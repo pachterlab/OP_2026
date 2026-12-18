@@ -1,0 +1,12 @@
+{
+  "c0": 0.6685048334716739,
+  "typical_retention": 0.6630118723592576,
+  "lambda_along": 0.2319836406038358,
+  "lambda_orth": 0.11588480862774587,
+  "sigma2": 0.11446336290047601,
+  "rho": 0.5634599330919551,
+  "loo_error": 0.025382113631605682,
+  "kernel_index": 0,
+  "n_training_pairs": 15,
+  "n_training_singles": 27
+}

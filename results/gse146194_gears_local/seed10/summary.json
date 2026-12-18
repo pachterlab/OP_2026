@@ -1,0 +1,58 @@
+{
+  "method": "GEARS local",
+  "dataset": "gse146194",
+  "data_root": "data/geo_gse146194_gears",
+  "split": "simulation",
+  "seed": 10,
+  "train_gene_set_size": 0.75,
+  "combo_seen2_train_frac": 0.75,
+  "device": "cpu",
+  "batch_size": 32,
+  "epochs": 20,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "elapsed_seconds": 362769.9064850807,
+  "test_metrics": {
+    "mse": 0.001088838114325578,
+    "mse_de": 0.05708192687112993,
+    "pearson": 0.994164228439331,
+    "pearson_de": 0.8524005293846131
+  },
+  "split_counts": [
+    {
+      "split": "test",
+      "n_perturbed_genes": 1,
+      "n_conditions": 11
+    },
+    {
+      "split": "test",
+      "n_perturbed_genes": 2,
+      "n_conditions": 19
+    },
+    {
+      "split": "train",
+      "n_perturbed_genes": 0,
+      "n_conditions": 1
+    },
+    {
+      "split": "train",
+      "n_perturbed_genes": 1,
+      "n_conditions": 27
+    },
+    {
+      "split": "train",
+      "n_perturbed_genes": 2,
+      "n_conditions": 15
+    },
+    {
+      "split": "val",
+      "n_perturbed_genes": 1,
+      "n_conditions": 3
+    },
+    {
+      "split": "val",
+      "n_perturbed_genes": 2,
+      "n_conditions": 3
+    }
+  ]
+}

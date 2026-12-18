@@ -1,0 +1,39 @@
+# Raw and derived data (recreated by scripts/download_data.py, scripts/prepare_data.py and the workflows)
+data/*
+!data/README.md
+!data/manifest.json
+*.h5ad
+*.h5
+*.hdf5
+
+# results/ is committed: it holds the result files the paper notebooks read.
+# Packed copies of it (scripts/make_results_bundle.py) are not.
+ping_paper_results.tar.gz
+ping_paper_results.manifest.txt
+logs/
+
+# External tools cloned for the baselines
+external/
+
+# Scratch
+tmp/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+
+# OS
+.DS_Store

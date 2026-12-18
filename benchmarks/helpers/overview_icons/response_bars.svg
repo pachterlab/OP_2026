@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 44" width="62" height="44" stroke-linejoin="round" stroke-linecap="round">
+<desc>Signed bar thumbnail: one bar (shade) per gene program, up for a program raised and down for one lowered relative to control, around the zero line (gray). Schematic; no scale.</desc>
+<rect x="4" y="15" width="4" height="9" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="9.5" y="24" width="4" height="5" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="15.0" y="10" width="4" height="14" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="20.5" y="21" width="4" height="3" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="26.0" y="24" width="4" height="11" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="31.5" y="18" width="4" height="6" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="37.0" y="24" width="4" height="3" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="42.5" y="13" width="4" height="11" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="48.0" y="24" width="4" height="7" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<rect x="53.5" y="22" width="4" height="2" rx="1" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<line x1="2" y1="24" x2="60.0" y2="24" stroke="#4D4D4D" stroke-width="1"/>
+</svg>

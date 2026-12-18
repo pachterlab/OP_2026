@@ -1,0 +1,550 @@
+{
+  "selected_rank": 20,
+  "max_excess_rank": 30,
+  "tolerance": 0.003683225694626695,
+  "n_restarts": 100,
+  "n_cells_fit": 17686,
+  "n_genes_weighted": 670,
+  "gene_weights": {
+    "min_gene_cells": 25,
+    "n_prevalent": 15359,
+    "gene_weight_fdr": 0.05,
+    "gene_weight_deviation_threshold": 2.944356013358918,
+    "gene_weight_scatter_turn_cp10k_mean": 0.6314414985397921,
+    "n_genes_above_typical": 7596,
+    "n_genes_weighted": 670
+  },
+  "ranks": [
+    {
+      "rank": 2,
+      "explained_energy": 0.10878,
+      "explained_energy_std": 0.003736,
+      "independent_genes_energy": 0.005109,
+      "excess": 0.103672,
+      "reconstruction_error": 0.944044,
+      "restart_agreement": 0.760984
+    },
+    {
+      "rank": 3,
+      "explained_energy": 0.126754,
+      "explained_energy_std": 0.005355,
+      "independent_genes_energy": 0.007646,
+      "excess": 0.119108,
+      "reconstruction_error": 0.934476,
+      "restart_agreement": 0.847782
+    },
+    {
+      "rank": 4,
+      "explained_energy": 0.142039,
+      "explained_energy_std": 0.005519,
+      "independent_genes_energy": 0.010184,
+      "excess": 0.131855,
+      "reconstruction_error": 0.926262,
+      "restart_agreement": 0.786657
+    },
+    {
+      "rank": 5,
+      "explained_energy": 0.156753,
+      "explained_energy_std": 0.006129,
+      "independent_genes_energy": 0.012721,
+      "excess": 0.144032,
+      "reconstruction_error": 0.918285,
+      "restart_agreement": 0.764835
+    },
+    {
+      "rank": 6,
+      "explained_energy": 0.166971,
+      "explained_energy_std": 0.005917,
+      "independent_genes_energy": 0.015254,
+      "excess": 0.151717,
+      "reconstruction_error": 0.912704,
+      "restart_agreement": 0.778011
+    },
+    {
+      "rank": 7,
+      "explained_energy": 0.174977,
+      "explained_energy_std": 0.005596,
+      "independent_genes_energy": 0.01778,
+      "excess": 0.157197,
+      "reconstruction_error": 0.908308,
+      "restart_agreement": 0.745725
+    },
+    {
+      "rank": 8,
+      "explained_energy": 0.180687,
+      "explained_energy_std": 0.005572,
+      "independent_genes_energy": 0.020296,
+      "excess": 0.160391,
+      "reconstruction_error": 0.905159,
+      "restart_agreement": 0.648382
+    },
+    {
+      "rank": 9,
+      "explained_energy": 0.187073,
+      "explained_energy_std": 0.005051,
+      "independent_genes_energy": 0.022808,
+      "excess": 0.164266,
+      "reconstruction_error": 0.901624,
+      "restart_agreement": 0.660938
+    },
+    {
+      "rank": 10,
+      "explained_energy": 0.191855,
+      "explained_energy_std": 0.003905,
+      "independent_genes_energy": 0.025318,
+      "excess": 0.166537,
+      "reconstruction_error": 0.898969,
+      "restart_agreement": 0.6403
+    },
+    {
+      "rank": 11,
+      "explained_energy": 0.197067,
+      "explained_energy_std": 0.003956,
+      "independent_genes_energy": 0.027818,
+      "excess": 0.16925,
+      "reconstruction_error": 0.896065,
+      "restart_agreement": 0.622111
+    },
+    {
+      "rank": 12,
+      "explained_energy": 0.201287,
+      "explained_energy_std": 0.00381,
+      "independent_genes_energy": 0.030311,
+      "excess": 0.170976,
+      "reconstruction_error": 0.893707,
+      "restart_agreement": 0.616946
+    },
+    {
+      "rank": 13,
+      "explained_energy": 0.204749,
+      "explained_energy_std": 0.003667,
+      "independent_genes_energy": 0.032798,
+      "excess": 0.171951,
+      "reconstruction_error": 0.891768,
+      "restart_agreement": 0.613831
+    },
+    {
+      "rank": 14,
+      "explained_energy": 0.209769,
+      "explained_energy_std": 0.003781,
+      "independent_genes_energy": 0.035283,
+      "excess": 0.174486,
+      "reconstruction_error": 0.888949,
+      "restart_agreement": 0.592947
+    },
+    {
+      "rank": 15,
+      "explained_energy": 0.211627,
+      "explained_energy_std": 0.003773,
+      "independent_genes_energy": 0.03776,
+      "excess": 0.173867,
+      "reconstruction_error": 0.887904,
+      "restart_agreement": 0.560533
+    },
+    {
+      "rank": 16,
+      "explained_energy": 0.215011,
+      "explained_energy_std": 0.003927,
+      "independent_genes_energy": 0.040236,
+      "excess": 0.174775,
+      "reconstruction_error": 0.885996,
+      "restart_agreement": 0.547282
+    },
+    {
+      "rank": 17,
+      "explained_energy": 0.219331,
+      "explained_energy_std": 0.00371,
+      "independent_genes_energy": 0.042706,
+      "excess": 0.176624,
+      "reconstruction_error": 0.883555,
+      "restart_agreement": 0.534064
+    },
+    {
+      "rank": 18,
+      "explained_energy": 0.222864,
+      "explained_energy_std": 0.003799,
+      "independent_genes_energy": 0.045176,
+      "excess": 0.177688,
+      "reconstruction_error": 0.881553,
+      "restart_agreement": 0.55137
+    },
+    {
+      "rank": 19,
+      "explained_energy": 0.226214,
+      "explained_energy_std": 0.004063,
+      "independent_genes_energy": 0.047632,
+      "excess": 0.178581,
+      "reconstruction_error": 0.879651,
+      "restart_agreement": 0.548001
+    },
+    {
+      "rank": 20,
+      "explained_energy": 0.229512,
+      "explained_energy_std": 0.004095,
+      "independent_genes_energy": 0.050088,
+      "excess": 0.179424,
+      "reconstruction_error": 0.877774,
+      "restart_agreement": 0.54855
+    },
+    {
+      "rank": 21,
+      "explained_energy": 0.233265,
+      "explained_energy_std": 0.003979,
+      "independent_genes_energy": 0.052537,
+      "excess": 0.180728,
+      "reconstruction_error": 0.875634,
+      "restart_agreement": 0.545575
+    },
+    {
+      "rank": 22,
+      "explained_energy": 0.235603,
+      "explained_energy_std": 0.003719,
+      "independent_genes_energy": 0.054985,
+      "excess": 0.180618,
+      "reconstruction_error": 0.874298,
+      "restart_agreement": 0.529981
+    },
+    {
+      "rank": 23,
+      "explained_energy": 0.237897,
+      "explained_energy_std": 0.003732,
+      "independent_genes_energy": 0.057429,
+      "excess": 0.180468,
+      "reconstruction_error": 0.872985,
+      "restart_agreement": 0.499034
+    },
+    {
+      "rank": 24,
+      "explained_energy": 0.240953,
+      "explained_energy_std": 0.003765,
+      "independent_genes_energy": 0.059867,
+      "excess": 0.181086,
+      "reconstruction_error": 0.871233,
+      "restart_agreement": 0.47975
+    },
+    {
+      "rank": 25,
+      "explained_energy": 0.241172,
+      "explained_energy_std": 0.003755,
+      "independent_genes_energy": 0.062305,
+      "excess": 0.178867,
+      "reconstruction_error": 0.871107,
+      "restart_agreement": 0.473323
+    },
+    {
+      "rank": 26,
+      "explained_energy": 0.245776,
+      "explained_energy_std": 0.003918,
+      "independent_genes_energy": 0.06473,
+      "excess": 0.181045,
+      "reconstruction_error": 0.868461,
+      "restart_agreement": 0.485738
+    },
+    {
+      "rank": 27,
+      "explained_energy": 0.248369,
+      "explained_energy_std": 0.003741,
+      "independent_genes_energy": 0.067153,
+      "excess": 0.181216,
+      "reconstruction_error": 0.866966,
+      "restart_agreement": 0.485236
+    },
+    {
+      "rank": 28,
+      "explained_energy": 0.250552,
+      "explained_energy_std": 0.003534,
+      "independent_genes_energy": 0.069571,
+      "excess": 0.180981,
+      "reconstruction_error": 0.865706,
+      "restart_agreement": 0.464688
+    },
+    {
+      "rank": 29,
+      "explained_energy": 0.254056,
+      "explained_energy_std": 0.003548,
+      "independent_genes_energy": 0.071987,
+      "excess": 0.182068,
+      "reconstruction_error": 0.863681,
+      "restart_agreement": 0.482675
+    },
+    {
+      "rank": 30,
+      "explained_energy": 0.256888,
+      "explained_energy_std": 0.003683,
+      "independent_genes_energy": 0.074402,
+      "excess": 0.182486,
+      "reconstruction_error": 0.86204,
+      "restart_agreement": 0.482665
+    },
+    {
+      "rank": 31,
+      "explained_energy": 0.258642,
+      "explained_energy_std": 0.00373,
+      "independent_genes_energy": 0.076815,
+      "excess": 0.181827,
+      "reconstruction_error": 0.861021,
+      "restart_agreement": 0.482369
+    },
+    {
+      "rank": 32,
+      "explained_energy": 0.261638,
+      "explained_energy_std": 0.003812,
+      "independent_genes_energy": 0.079223,
+      "excess": 0.182415,
+      "reconstruction_error": 0.85928,
+      "restart_agreement": 0.47757
+    },
+    {
+      "rank": 33,
+      "explained_energy": 0.263469,
+      "explained_energy_std": 0.003917,
+      "independent_genes_energy": 0.081626,
+      "excess": 0.181843,
+      "reconstruction_error": 0.858214,
+      "restart_agreement": 0.466191
+    },
+    {
+      "rank": 34,
+      "explained_energy": 0.264846,
+      "explained_energy_std": 0.003914,
+      "independent_genes_energy": 0.084028,
+      "excess": 0.180818,
+      "reconstruction_error": 0.857411,
+      "restart_agreement": 0.470766
+    },
+    {
+      "rank": 35,
+      "explained_energy": 0.267335,
+      "explained_energy_std": 0.003854,
+      "independent_genes_energy": 0.086429,
+      "excess": 0.180907,
+      "reconstruction_error": 0.855958,
+      "restart_agreement": 0.456326
+    },
+    {
+      "rank": 36,
+      "explained_energy": 0.269034,
+      "explained_energy_std": 0.003731,
+      "independent_genes_energy": 0.088829,
+      "excess": 0.180205,
+      "reconstruction_error": 0.854966,
+      "restart_agreement": 0.451306
+    },
+    {
+      "rank": 37,
+      "explained_energy": 0.270133,
+      "explained_energy_std": 0.003591,
+      "independent_genes_energy": 0.091229,
+      "excess": 0.178904,
+      "reconstruction_error": 0.854323,
+      "restart_agreement": 0.450349
+    },
+    {
+      "rank": 38,
+      "explained_energy": 0.270505,
+      "explained_energy_std": 0.003765,
+      "independent_genes_energy": 0.093612,
+      "excess": 0.176893,
+      "reconstruction_error": 0.854105,
+      "restart_agreement": 0.42361
+    },
+    {
+      "rank": 39,
+      "explained_energy": 0.273303,
+      "explained_energy_std": 0.003797,
+      "independent_genes_energy": 0.095993,
+      "excess": 0.17731,
+      "reconstruction_error": 0.852465,
+      "restart_agreement": 0.423207
+    },
+    {
+      "rank": 40,
+      "explained_energy": 0.274742,
+      "explained_energy_std": 0.003828,
+      "independent_genes_energy": 0.098372,
+      "excess": 0.17637,
+      "reconstruction_error": 0.851621,
+      "restart_agreement": 0.439695
+    },
+    {
+      "rank": 41,
+      "explained_energy": 0.277446,
+      "explained_energy_std": 0.004091,
+      "independent_genes_energy": 0.100739,
+      "excess": 0.176707,
+      "reconstruction_error": 0.850031,
+      "restart_agreement": 0.420352
+    },
+    {
+      "rank": 42,
+      "explained_energy": 0.279342,
+      "explained_energy_std": 0.003874,
+      "independent_genes_energy": 0.1031,
+      "excess": 0.176242,
+      "reconstruction_error": 0.848916,
+      "restart_agreement": 0.429037
+    },
+    {
+      "rank": 43,
+      "explained_energy": 0.281234,
+      "explained_energy_std": 0.003627,
+      "independent_genes_energy": 0.105434,
+      "excess": 0.175799,
+      "reconstruction_error": 0.847801,
+      "restart_agreement": 0.427384
+    },
+    {
+      "rank": 44,
+      "explained_energy": 0.284756,
+      "explained_energy_std": 0.003803,
+      "independent_genes_energy": 0.107766,
+      "excess": 0.17699,
+      "reconstruction_error": 0.845721,
+      "restart_agreement": 0.430023
+    },
+    {
+      "rank": 45,
+      "explained_energy": 0.286448,
+      "explained_energy_std": 0.0039,
+      "independent_genes_energy": 0.110098,
+      "excess": 0.17635,
+      "reconstruction_error": 0.84472,
+      "restart_agreement": 0.430275
+    },
+    {
+      "rank": 46,
+      "explained_energy": 0.288113,
+      "explained_energy_std": 0.004047,
+      "independent_genes_energy": 0.11242,
+      "excess": 0.175693,
+      "reconstruction_error": 0.843734,
+      "restart_agreement": 0.42602
+    },
+    {
+      "rank": 47,
+      "explained_energy": 0.289191,
+      "explained_energy_std": 0.003804,
+      "independent_genes_energy": 0.11474,
+      "excess": 0.17445,
+      "reconstruction_error": 0.843095,
+      "restart_agreement": 0.422758
+    },
+    {
+      "rank": 48,
+      "explained_energy": 0.2913,
+      "explained_energy_std": 0.003743,
+      "independent_genes_energy": 0.11705,
+      "excess": 0.174251,
+      "reconstruction_error": 0.841843,
+      "restart_agreement": 0.431164
+    },
+    {
+      "rank": 49,
+      "explained_energy": 0.292465,
+      "explained_energy_std": 0.00386,
+      "independent_genes_energy": 0.11935,
+      "excess": 0.173115,
+      "reconstruction_error": 0.841151,
+      "restart_agreement": 0.416255
+    },
+    {
+      "rank": 50,
+      "explained_energy": 0.293822,
+      "explained_energy_std": 0.00396,
+      "independent_genes_energy": 0.121648,
+      "excess": 0.172174,
+      "reconstruction_error": 0.840344,
+      "restart_agreement": 0.414709
+    },
+    {
+      "rank": 51,
+      "explained_energy": 0.296979,
+      "explained_energy_std": 0.004077,
+      "independent_genes_energy": 0.123924,
+      "excess": 0.173055,
+      "reconstruction_error": 0.838463,
+      "restart_agreement": 0.417327
+    },
+    {
+      "rank": 52,
+      "explained_energy": 0.298165,
+      "explained_energy_std": 0.004109,
+      "independent_genes_energy": 0.126198,
+      "excess": 0.171966,
+      "reconstruction_error": 0.837756,
+      "restart_agreement": 0.413407
+    },
+    {
+      "rank": 53,
+      "explained_energy": 0.299992,
+      "explained_energy_std": 0.004079,
+      "independent_genes_energy": 0.128471,
+      "excess": 0.171522,
+      "reconstruction_error": 0.836665,
+      "restart_agreement": 0.411273
+    },
+    {
+      "rank": 54,
+      "explained_energy": 0.302382,
+      "explained_energy_std": 0.004175,
+      "independent_genes_energy": 0.130729,
+      "excess": 0.171652,
+      "reconstruction_error": 0.835236,
+      "restart_agreement": 0.414574
+    },
+    {
+      "rank": 55,
+      "explained_energy": 0.30394,
+      "explained_energy_std": 0.004053,
+      "independent_genes_energy": 0.132985,
+      "excess": 0.170955,
+      "reconstruction_error": 0.834302,
+      "restart_agreement": 0.412789
+    },
+    {
+      "rank": 56,
+      "explained_energy": 0.307015,
+      "explained_energy_std": 0.003869,
+      "independent_genes_energy": 0.13523,
+      "excess": 0.171785,
+      "reconstruction_error": 0.832457,
+      "restart_agreement": 0.416323
+    },
+    {
+      "rank": 57,
+      "explained_energy": 0.308646,
+      "explained_energy_std": 0.004014,
+      "independent_genes_energy": 0.137475,
+      "excess": 0.171171,
+      "reconstruction_error": 0.831477,
+      "restart_agreement": 0.41544
+    },
+    {
+      "rank": 58,
+      "explained_energy": 0.311033,
+      "explained_energy_std": 0.004119,
+      "independent_genes_energy": 0.139718,
+      "excess": 0.171316,
+      "reconstruction_error": 0.83004,
+      "restart_agreement": 0.415741
+    },
+    {
+      "rank": 59,
+      "explained_energy": 0.312814,
+      "explained_energy_std": 0.004159,
+      "independent_genes_energy": 0.141954,
+      "excess": 0.170859,
+      "reconstruction_error": 0.828967,
+      "restart_agreement": 0.416282
+    },
+    {
+      "rank": 60,
+      "explained_energy": 0.313752,
+      "explained_energy_std": 0.004093,
+      "independent_genes_energy": 0.144189,
+      "excess": 0.169563,
+      "reconstruction_error": 0.828401,
+      "restart_agreement": 0.406842
+    }
+  ]
+}

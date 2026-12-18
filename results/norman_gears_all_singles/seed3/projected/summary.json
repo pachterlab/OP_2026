@@ -1,0 +1,38 @@
+{
+  "gene_response_dir": "results/norman_gears_all_singles/seed3",
+  "loadings": "results/norman_ping_programs_logcp10k/gene_program_loadings.csv",
+  "scale": "results/norman_ping_programs_logcp10k/gene_nmf_scale.csv",
+  "output_dir": "results/norman_gears_all_singles/seed3/projected",
+  "n_genes_projected": 1801,
+  "n_programs": 9,
+  "n_conditions_scored": 74,
+  "canonical_observed": "results/norman_ping_programs_logcp10k_pairmodel/seed3/relative_response_raw.csv",
+  "dropped_conditions_not_in_canonical": [],
+  "summary": [
+    {
+      "model": "norman_gears_all_singles_seed3_geneinput_projected_to_programs",
+      "n_conditions": 74,
+      "mean_cosine": 0.6719771079394958,
+      "median_cosine": 0.7215716484839623,
+      "min_cosine": -0.49499075675835547,
+      "mean_rmse": 1.373399440859199,
+      "median_rmse": 1.2159990777896694,
+      "mean_relative_residual_norm": 1.164170038200086,
+      "median_relative_residual_norm": 0.8868616274592399,
+      "rrmse": 0.8613914331540926,
+      "global_r2": -0.20702175708176274,
+      "bootstrap_n": 1000,
+      "bootstrap_ci": 0.95,
+      "global_r2_ci_lower": -0.5530271922291673,
+      "global_r2_ci_upper": -0.028614739356021008,
+      "mean_cosine_ci_lower": 0.6206431444511666,
+      "mean_cosine_ci_upper": 0.7146387835678614,
+      "mean_relative_residual_norm_ci_lower": 0.9892184530065719,
+      "mean_relative_residual_norm_ci_upper": 1.4240710569153172,
+      "permutation_pvalue_global_r2": 0.0001,
+      "permutation_pvalue_mean_cosine": 0.0,
+      "n_permutations": 10000
+    }
+  ],
+  "elapsed_seconds": 19810.0
+}

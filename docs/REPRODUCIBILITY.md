@@ -1,0 +1,170 @@
+# Reproducibility Guide
+
+This document records the intended path from a fresh clone to regenerated PING
+inputs and validation outputs.
+
+## 1. Install
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -U pip
+python -m pip install -e .
+```
+
+That is enough for the `ping` package, the tests and the notebooks. The
+baselines are not bundled into the core install: each workflow step names the
+conda environment it runs in, and three scripts build them on a Linux host
+with miniconda at `~/miniconda3`:
+
+```bash
+bash setup_server.sh --env-only        # ping and ping-cpa, and the external/ checkouts
+bash setup_baselines.sh                # the per-method environments (or name the ones wanted)
+```
+
+| Environment | Built by | Methods |
+| --- | --- | --- |
+| `ping` (the default) | `setup_server.sh` | PING, GEARS, scFoundation-GEARS, CIPHER, D-SPIN, projection and scoring |
+| `ping-cpa` | `setup_server.sh` | scGen (K562), chemCPA, PerturbNet, scVIDR |
+| `ping-cpa-gpu` | `setup_baselines.sh` | CPA, scGen (PBMC), CellOT, PerturbNet leave-one-combination-out |
+| `cellflow-gpu` | `setup_baselines.sh` | CellFlow |
+| `biolord` | `setup_baselines.sh` | biolord |
+| `scouter` | `setup_baselines.sh` | Scouter |
+| `attentionpert` | `setup_baselines.sh` | AttentionPert |
+| `samsvae` | `setup_baselines.sh` | SAMS-VAE |
+| `ping-state` | `setup_baselines.sh` | ARC/STATE |
+
+`setup_server.sh` installs CPU builds of PyTorch unless `TORCH_WHEELS` is set
+(for example `TORCH_WHEELS=cu121 bash setup_server.sh --env-only` on the GPU
+host, where the GEARS steps run in the `ping` environment);
+`setup_baselines.sh` installs CUDA 12.1 builds by default.
+
+`benchmarks/setup/clone_external.sh` (called by `setup_server.sh`) clones the
+baseline code that is loaded from `external/` -- scVIDR, chemCPA, PerturbNet,
+CellOT, scFoundation, AttentionPert and SAMS-VAE -- each at the commit the
+reported results were produced with.
+
+Four inputs are not downloaded by any script and must be put in place by hand:
+
+| Input | Path | Source |
+| --- | --- | --- |
+| scFoundation weights | `external/scFoundation/model/models/models.ckpt` | the link in `external/scFoundation/model/models/download.txt` |
+| GenePT gene embeddings (Scouter) | `data/scouter_embd/GenePT_gene_embedding_ada_text.pickle` | the GenePT data release on Zenodo ([10.5281/zenodo.10833191](https://doi.org/10.5281/zenodo.10833191)), linked from [yiqunchen/GenePT](https://github.com/yiqunchen/GenePT) |
+| gene2vec embeddings (AttentionPert) | `data/attnpert_gene2vec/gene2vec_dim_200_iter_9_w2v.txt` | `pre_trained_emb/` of https://github.com/jingcheng-du/Gene2vec |
+| MSigDB Hallmark and GO:BP gene sets (`interpretation`) | `data/gene_sets/h.all.v2024.1.Hs.symbols.gmt`, `data/gene_sets/c5.go.bp.v2024.1.Hs.symbols.gmt` | MSigDB v2024.1.Hs |
+
+## 2. Download Raw Data
+
+The central manifest is `data_sources.json`, covering the PBMC drug panel
+(D-SPIN):
+
+```bash
+python3 scripts/download_data.py list
+python3 scripts/download_data.py download dspin
+python3 scripts/download_data.py verify dspin
+```
+
+Use an external data root for large files:
+
+```bash
+python3 scripts/download_data.py --data-root ~/data/ping download dspin
+```
+
+The downloader resumes partial URL downloads through `.part` files when the
+server supports byte ranges. It verifies MD5 checksums where checksums are
+declared in the manifest.
+
+**The `gears_gene2go` download (in the manifest above) fetches only GEARS's gene-to-GO annotation**; GEARS's own
+expression release (a reduced 5,045-gene panel with a wrong `cell_type` label) is not used.
+The genetic-interaction benchmark datasets are each built directly from their
+raw GEO deposit instead, which is **not** currently wired into
+`data_sources.json`/`download_data.py` -- download each accession's raw
+supplementary files by hand from GEO before running the corresponding
+`prepare_geo_*_data.py` script (each script's own docstring documents exactly
+what it expects to find):
+
+| Dataset (paper name) | GEO accession | Raw files go in | Prep script |
+| --- | --- | --- | --- |
+| K562 CRISPRa screen (Norman et al. 2019) | GSE133344 | `data/geo_gse133344` | `benchmarks/norman/prepare_geo_norman_data.py --geo-dir data/geo_gse133344 --output-data-root data/geo_norman_gears` |
+| K562 CRISPRi screen (Replogle et al. 2020) | GSE146194 | `data/geo_gse146194` | `benchmarks/gse146194/prepare_geo_gse146194_data.py --geo-dir data/geo_gse146194 --output-data-root data/geo_gse146194_gears` |
+
+`prepare_geo_norman_data.py` also still needs `gene2go_all.pkl` from the
+`gears_gene2go` download above (`--gene2go-source`, reused as-is --
+it's keyed by gene identity, not by which expression release it ships with).
+
+Each of these prep scripts is the first step of its dataset's first workflow (section 4), so once the raw
+files are in place the workflows build the panels themselves.
+
+## 3. Prepare Derived Inputs
+
+The PBMC drug-pair panel input is generated by `scripts/prepare_data.py`.
+
+```bash
+python3 scripts/prepare_data.py list
+python3 scripts/prepare_data.py run pbmc-drug-panel-cd3
+```
+
+`prepare_data.py` only covers that PBMC panel -- the genetic-interaction
+datasets (Norman, GSE146194) are each prepared by
+their own dedicated `prepare_geo_*_data.py` script (Step 2 above), invoked
+directly rather than through this generic runner, and the remaining PBMC
+inputs are built by workflow steps (`pbmc-drug-profiling-inputs` and the PBMC
+PING workflows).
+
+## 4. Reproduce the Results
+
+Every reported result -- PING's and every baseline's, including the projection
+of gene-space baselines onto PING's programs and their scoring against the
+shared ground truth -- is a step of a named workflow in
+`workflows/reproduction_workflows.json`, run by `scripts/reproduce_results.py`.
+Run the workflows in this order (each skips steps whose outputs exist):
+
+```bash
+R="python3 scripts/reproduce_results.py --results-root results run"
+
+# K562 CRISPRa (Norman) and K562 CRISPRi (GSE146194): PING + GEARS, then the other baselines, then their scoring
+$R norman-genetic-perturbation  && $R norman-genetic-baselines    && $R norman-genetic-baselines-scoring
+$R gse146194-genetic-perturbation && $R gse146194-genetic-baselines && $R gse146194-genetic-baselines-scoring
+
+# PBMC: the full-panel inputs, then the baselines (the ground-truth steps read their condition lists), then PING,
+# then the baselines' scoring
+$R pbmc-drug-profiling-inputs && $R pbmc-drug-baselines
+$R pbmc-drug-pairs-ping && $R pbmc-dosage-ping && $R pbmc-new-drug-ping
+$R pbmc-drug-baselines-scoring
+
+# Program-basis rank selection, the precision-sensitivity figure, interpretation analyses, the tables and
+# figures, then the CRISPRa PFlog-vs-logcp10k comparison (it reads the stratified CRISPRa table)
+$R nmf-rank-selection && $R precision-sensitivity && $R interpretation && $R paper-tables-and-figures && $R norman-pflog-comparison
+```
+
+The benchmark figures and the numbers the paper's tables and text quote are
+produced from the finished results by the notebooks in `notebooks/`
+(`notebooks/README.md` maps each figure and table to its notebook);
+`python3 scripts/run_paper_notebooks.py --results-root results` executes them
+all. They need only the result files committed under `results/`, so a reader
+can run them from a fresh clone without rerunning any workflow
+(`scripts/make_results_bundle.py` lists and packs exactly the files they read).
+
+**Environments and GPUs.** Steps that need another conda environment name it
+(`"conda_env"`; `{python}` then resolves to `<conda-root>/envs/<env>/bin/python`,
+override with `--conda-root` or `--env-python NAME=PATH`), and steps that need
+a CUDA GPU are marked `"gpu": true`. To run CPU steps on one host and GPU
+steps on another against the same results tree, use `--gpu-steps skip` and
+`--gpu-steps only`. GEARS and the other neural-network baselines are slow
+enough on CPU to stall a campaign; run their steps on a GPU host.
+
+**Provenance.** The runner records every step it executes (exact command,
+environment, host, start time, elapsed time, git commit and a hash of any
+uncommitted changes) in `results/_workflow_provenance/<workflow>/<step>.json`.
+Training of stochastic models is not bit-reproducible, so a rerun reproduces
+those numbers only up to seed-level variation.
+
+Use dry-run mode to inspect exact commands:
+
+```bash
+python3 scripts/reproduce_results.py --results-root results run all --dry-run
+```
+
+To resume a partially completed workflow, rerun the same command. Steps with
+all declared outputs present are skipped unless `--rerun` is supplied. Use
+`--from-step STEP_NAME` or `--only-step STEP_NAME` for finer control.

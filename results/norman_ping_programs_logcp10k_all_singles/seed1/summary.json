@@ -1,0 +1,22 @@
+{
+  "method": "PING all-singles variants (Supplemental Table S8)",
+  "ping_dir": "results/norman_ping_programs_logcp10k_pairmodel/seed1",
+  "adata": "data/geo_norman_gears/norman/perturb_processed.h5ad",
+  "eval_set": "standard GEARS split test doubles (n_perturbed_genes == 2, split == test)",
+  "n_eval_conditions": 73,
+  "variants": {
+    "naive_sum_eb": {
+      "models": [
+        "naive_sum"
+      ],
+      "n_train_conditions": 103
+    },
+    "naive_sum_scaled": {
+      "models": [
+        "naive_sum_scaled"
+      ],
+      "n_train_conditions": 103
+    }
+  },
+  "elapsed_seconds": 7.7
+}

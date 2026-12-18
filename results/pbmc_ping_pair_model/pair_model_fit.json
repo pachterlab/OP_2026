@@ -1,0 +1,12 @@
+{
+  "c0": 0.6695496276074059,
+  "typical_retention": 0.616175825846407,
+  "lambda_along": 1.9382203036703056,
+  "lambda_orth": 0.19111416421220054,
+  "sigma2": 0.011478553767768029,
+  "rho": 1.0,
+  "loo_error": 0.06352034733850864,
+  "kernel_index": 0,
+  "n_training_pairs": 65,
+  "note": "fit on all pairs, for interpretation; LOCO predictions refit without each held-out pair"
+}

@@ -1,0 +1,16 @@
+{
+  "method": "AttentionPert (Bai et al. 2024)",
+  "adata_root": "data/attnpert_norman_hvg",
+  "dataset_name": "norman",
+  "gene2vec_file": "data/attnpert_norman_hvg/norman/gene2vec.npy",
+  "split": "GEARS simulation",
+  "split_source": "shared on-disk cache with vanilla GEARS, verified against results/norman_gears_local_geo/seed2/gears_split_conditions.csv",
+  "seed": 2,
+  "train_gene_set_size": 0.75,
+  "epochs": 20,
+  "beta": 0.05,
+  "device": "cuda",
+  "elapsed_seconds": 9236.9,
+  "train_seconds": 9117.7,
+  "n_test_conditions": 108
+}

@@ -1,0 +1,11 @@
+{
+  "method": "Ahlmann-Eltze style additive baselines",
+  "formula": "y_hat(A+B) = y(A) + y(B) - y(control)",
+  "strict_train_singles": "Uses only single-gene perturbation means assigned to the GEARS training split; missing unseen single components contribute zero response.",
+  "all_singles": "Uses all observed single-gene perturbation means, matching the double-perturbation setup in Ahlmann-Eltze et al. where all singles are in training; this discloses held-out single test responses under the GEARS simulation split and is not a fair comparison to methods trained under that split's strict train/test separation.",
+  "ping_dir": "results/gse146194_ping_geo_logcp10k/seed15",
+  "adata": "data/geo_gse146194_gears/gse146194/perturb_processed.h5ad",
+  "n_conditions": 79,
+  "n_genes": 33694,
+  "elapsed_seconds": 38.09062433242798
+}

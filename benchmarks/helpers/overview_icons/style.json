@@ -1,0 +1,112 @@
+{
+  "_comment": "Styling for the overview figure's icons and cartoon (read by schematic.py). Every color, stroke width and font comes from here. Hues are Okabe-Ito colors with tints and shades, so an element drawn in 'blue' in the cartoon matches the blue it has in the paper's data plots.",
+  "hues": {
+    "blue": {
+      "base": "#0072B2",
+      "wash": "#E6F1F7",
+      "fill": "#B8D8E9",
+      "shade": "#66AAD1",
+      "ink": "#003F62"
+    },
+    "vermillion": {
+      "base": "#D55E00",
+      "wash": "#FBEFE6",
+      "fill": "#F3D2B8",
+      "shade": "#E69E66",
+      "ink": "#753400"
+    },
+    "green": {
+      "base": "#009E73",
+      "wash": "#E6F5F1",
+      "fill": "#B8E4D8",
+      "shade": "#66C5AB",
+      "ink": "#00573F"
+    },
+    "purple": {
+      "base": "#CC79A7",
+      "wash": "#FAF2F6",
+      "fill": "#F1D9E6",
+      "shade": "#E0AFCA",
+      "ink": "#70435C"
+    },
+    "orange": {
+      "base": "#E69F00",
+      "wash": "#FCF5E6",
+      "fill": "#F8E4B8",
+      "shade": "#F0C566",
+      "ink": "#7F5700"
+    },
+    "sky": {
+      "base": "#56B4E9",
+      "wash": "#EEF8FD",
+      "fill": "#D0EAF9",
+      "shade": "#9AD2F2",
+      "ink": "#2F6380"
+    },
+    "yellow": {
+      "base": "#F0E442",
+      "wash": "#FEFCEC",
+      "fill": "#FBF7CA",
+      "shade": "#F6EF8E",
+      "ink": "#847D24"
+    },
+    "gray": {
+      "base": "#7F7F7F",
+      "wash": "#F2F2F2",
+      "fill": "#DBDBDB",
+      "shade": "#B2B2B2",
+      "ink": "#464646"
+    }
+  },
+  "hue_roles": {
+    "wash": "panel or inset backgrounds",
+    "fill": "main body of an object (cell cytoplasm, tube liquid, organ)",
+    "shade": "inner parts and second tone (nucleus, bead, highlighted region)",
+    "ink": "outline of objects filled with this hue; text that names this hue's group",
+    "base": "small accents only: thin strands, dots, a single highlighted element"
+  },
+  "neutral": {
+    "text": "#222222",
+    "line": "#333333",
+    "outline": "#4D4D4D",
+    "mid": "#999999",
+    "light": "#E6E6E6",
+    "white": "#FFFFFF",
+    "none": "none"
+  },
+  "max_hues": 4,
+  "max_hues_note": "At most 4 hues per figure besides gray and the neutrals. Gray is for things that are context, not the subject.",
+  "stroke_px": {
+    "outline": 1.5,
+    "detail": 1.0,
+    "arrow": 2.0,
+    "block_arrow_outline": 0.0
+  },
+  "stroke_note": "Widths are at final size (1 px = 1/96 in). Every stroke in the figure uses one of these widths. Outlines use round joins and caps.",
+  "font": {
+    "family": [
+      "Noto Sans",
+      "sans-serif"
+    ],
+    "min_size_px": 9,
+    "label_px": 11,
+    "title_px": 13,
+    "panel_letter_px": 14,
+    "weight_title": "bold",
+    "note": "9 px is about 7 pt at final size; labels 11 px (8 pt). Sentence case. Real <text>, never outlined paths. Noto Sans is the figures skill's one font; an SVG names the font and does not carry it, so it must be installed where the SVG is rendered or converted (sans-serif is only the fallback)."
+  },
+  "size": {
+    "single_column_px": 326,
+    "double_column_px": 672,
+    "graphical_abstract_px": [
+      600,
+      600
+    ],
+    "note": "Draw at the printed size (96 px per inch): 3.4 in single column, 7 in double column."
+  },
+  "corner_radius_px": 6,
+  "allowed_extra_colors": [
+    "#000000",
+    "#FFFFFF"
+  ]
+}

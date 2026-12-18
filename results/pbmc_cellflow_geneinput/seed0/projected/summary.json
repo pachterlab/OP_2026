@@ -1,0 +1,38 @@
+{
+  "gene_response_dir": "results/pbmc_cellflow_geneinput/seed0",
+  "loadings": "results/pbmc_drug_panel_ping_programs/gene_program_loadings.csv",
+  "scale": "results/pbmc_drug_panel_ping_programs/gene_nmf_scale.csv",
+  "output_dir": "results/pbmc_cellflow_geneinput/seed0/projected",
+  "n_genes_projected": 670,
+  "n_programs": 20,
+  "n_conditions_scored": 65,
+  "canonical_observed": "results/_unified/pbmc_condition_responses.csv",
+  "dropped_conditions_not_in_canonical": [],
+  "summary": [
+    {
+      "model": "pbmc_cellflow_geneinput_seed0_geneinput_projected_to_programs",
+      "n_conditions": 65,
+      "mean_cosine": 0.5795585234475283,
+      "median_cosine": 0.5660842373172603,
+      "min_cosine": -0.044632718108142344,
+      "mean_rmse": 0.9391634676363885,
+      "median_rmse": 0.7628858760356956,
+      "mean_relative_residual_norm": 0.8429861225481744,
+      "median_relative_residual_norm": 0.8648469994726119,
+      "rrmse": 0.867635944304523,
+      "global_r2": -0.48895611480386325,
+      "bootstrap_n": 1000,
+      "bootstrap_ci": 0.95,
+      "global_r2_ci_lower": -0.7530998599942283,
+      "global_r2_ci_upper": -0.33149364164356493,
+      "mean_cosine_ci_lower": 0.5209799631354023,
+      "mean_cosine_ci_upper": 0.6399806876796563,
+      "mean_relative_residual_norm_ci_lower": 0.7855212217505743,
+      "mean_relative_residual_norm_ci_upper": 0.9087669603901971,
+      "permutation_pvalue_global_r2": 0.0,
+      "permutation_pvalue_mean_cosine": 0.0,
+      "n_permutations": 10000
+    }
+  ],
+  "elapsed_seconds": 290.0
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 63" width="74" height="63" stroke-linejoin="round" stroke-linecap="round">
+<desc>Heatmap / matrix thumbnail in one hue (sequential tints).</desc>
+<rect x="4" y="4" width="11" height="11" fill="#66AAD1" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="15" y="4" width="11" height="11" fill="#66AAD1" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="26" y="4" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="37" y="4" width="11" height="11" fill="#003F62" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="48" y="4" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="59" y="4" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="4" y="15" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="15" y="15" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="26" y="15" width="11" height="11" fill="#66AAD1" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="37" y="15" width="11" height="11" fill="#003F62" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="48" y="15" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="59" y="15" width="11" height="11" fill="#003F62" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="4" y="26" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="15" y="26" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="26" y="26" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="37" y="26" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="48" y="26" width="11" height="11" fill="#003F62" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="59" y="26" width="11" height="11" fill="#66AAD1" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="4" y="37" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="15" y="37" width="11" height="11" fill="#003F62" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="26" y="37" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="37" y="37" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="48" y="37" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="59" y="37" width="11" height="11" fill="#003F62" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="4" y="48" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="15" y="48" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="26" y="48" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="37" y="48" width="11" height="11" fill="#E6F1F7" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="48" y="48" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="59" y="48" width="11" height="11" fill="#B8D8E9" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="4" y="4" width="66" height="55" fill="none" stroke="#4D4D4D" stroke-width="1"/>
+</svg>

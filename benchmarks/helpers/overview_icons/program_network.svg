@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 58" width="62" height="58" stroke-linejoin="round" stroke-linecap="round">
+<desc>Sparse network of gene programs: nodes (fill) are programs, edges (ink) are nonzero partial correlations, the off-diagonal entries of a sparse precision matrix; most pairs are unconnected.</desc>
+<line x1="10" y1="12" x2="30" y2="6" stroke="#003F62" stroke-width="1"/>
+<line x1="30" y1="6" x2="50" y2="14" stroke="#003F62" stroke-width="1"/>
+<line x1="10" y1="12" x2="16" y2="32" stroke="#003F62" stroke-width="1"/>
+<line x1="30" y1="6" x2="38" y2="28" stroke="#003F62" stroke-width="1"/>
+<line x1="16" y1="32" x2="38" y2="28" stroke="#003F62" stroke-width="1"/>
+<line x1="50" y1="14" x2="38" y2="28" stroke="#003F62" stroke-width="1"/>
+<line x1="38" y1="28" x2="54" y2="40" stroke="#003F62" stroke-width="1"/>
+<line x1="16" y1="32" x2="26" y2="50" stroke="#003F62" stroke-width="1"/>
+<line x1="26" y1="50" x2="8" y2="50" stroke="#003F62" stroke-width="1"/>
+<line x1="38" y1="28" x2="26" y2="50" stroke="#003F62" stroke-width="1"/>
+<circle cx="10" cy="12" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="30" cy="6" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="50" cy="14" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="16" cy="32" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="38" cy="28" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="54" cy="40" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="26" cy="50" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="8" cy="50" r="5" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+</svg>

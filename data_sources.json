@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "default_data_root": "data",
+  "datasets": [
+    {
+      "name": "dspin_dosage_combination",
+      "groups": ["all", "raw", "dspin", "pbmc"],
+      "source_type": "url",
+      "url": "https://data.caltech.edu/records/2cjss-wgh69/files/dosage_combination_raw_counts.h5ad?download=1",
+      "target": "dosage_combination_raw_counts.h5ad",
+      "md5": "3aedeecc18b8acb54c7a97ffc3943ef7",
+      "size": "737M",
+      "description": "D-SPIN PBMC dosage-combination raw-count AnnData."
+    },
+    {
+      "name": "dspin_drug_profiling",
+      "groups": ["all", "raw", "dspin", "pbmc"],
+      "source_type": "url",
+      "url": "https://data.caltech.edu/records/2cjss-wgh69/files/drug_profiling_raw_counts.h5ad?download=1",
+      "target": "drug_profiling_raw_counts.h5ad",
+      "md5": "096962832d8dab9b863722bf20e935ed",
+      "size": "5.2G",
+      "description": "D-SPIN PBMC drug-profiling raw-count AnnData."
+    },
+    {
+      "name": "gears_gene2go",
+      "groups": ["all", "raw", "genetic", "gears", "norman"],
+      "source_type": "gears",
+      "target": "gears_norman_download/gene2go_all.pkl",
+      "description": "GEARS gene-to-GO annotation (gene2go_all.pkl), fetched by the GEARS PertData loader; the genetic benchmarks use it to build GO graphs."
+    }
+  ]
+}

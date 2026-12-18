@@ -1,0 +1,37 @@
+{
+  "gene_response_dir": "results/pbmc_arc_state_new_drug_genespace/seed2",
+  "loadings": "results/pbmc_drug_profiling_ping_programs/gene_program_loadings.csv",
+  "scale": "results/pbmc_drug_profiling_ping_programs/gene_nmf_scale.csv",
+  "output_dir": "results/pbmc_arc_state_new_drug_genespace/seed2/projected",
+  "n_genes_projected": 842,
+  "n_programs": 18,
+  "n_conditions_scored": 125,
+  "canonical_observed": "results/_canonical/pbmc_new_drug_observed_seed2.csv",
+  "dropped_conditions_not_in_canonical": [],
+  "summary": [
+    {
+      "model": "pbmc_arc_state_new_drug_genespace_seed2_geneinput_projected_to_programs",
+      "n_conditions": 125,
+      "mean_cosine": 0.3517168270249037,
+      "median_cosine": 0.4291210694813688,
+      "min_cosine": -0.5561557403131594,
+      "mean_rmse": 0.7447634299442618,
+      "median_rmse": 0.688216757627745,
+      "mean_relative_residual_norm": 3.736134001485552,
+      "median_relative_residual_norm": 1.1651276590109767,
+      "rrmse": 0.9743472147426188,
+      "global_r2": -0.5214415013009093,
+      "bootstrap_n": 1000,
+      "bootstrap_ci": 0.95,
+      "global_r2_ci_lower": -0.7376425030047971,
+      "global_r2_ci_upper": -0.37002293572817113,
+      "mean_cosine_ci_lower": 0.2877656908878695,
+      "mean_cosine_ci_upper": 0.42081841055081126,
+      "mean_relative_residual_norm_ci_lower": 3.0070487509231136,
+      "mean_relative_residual_norm_ci_upper": 4.448791067153645,
+      "permutation_pvalue_global_r2": 0.0,
+      "permutation_pvalue_mean_cosine": 0.0,
+      "n_permutations": 10000
+    }
+  ]
+}

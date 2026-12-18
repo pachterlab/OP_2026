@@ -1,0 +1,53 @@
+{
+  "source": "https://data.caltech.edu/records/2cjss-wgh69",
+  "files": [
+    {
+      "path": "data/dosage_combination_raw_counts.h5ad",
+      "download_url": "https://data.caltech.edu/records/2cjss-wgh69/files/dosage_combination_raw_counts.h5ad?download=1",
+      "md5": "3aedeecc18b8acb54c7a97ffc3943ef7",
+      "n_obs": 173412,
+      "n_vars": 32738,
+      "obs_columns": [
+        "batch",
+        "CD3",
+        "sample_id",
+        "sample_batch",
+        "n_counts",
+        "frac_mito",
+        "leiden",
+        "cell_type_coarse"
+      ],
+      "var_columns": [
+        "gene_ENSG",
+        "gene_name"
+      ]
+    },
+    {
+      "path": "data/drug_profiling_raw_counts.h5ad",
+      "download_url": "https://data.caltech.edu/records/2cjss-wgh69/files/drug_profiling_raw_counts.h5ad?download=1",
+      "md5": "096962832d8dab9b863722bf20e935ed",
+      "n_obs": 1097341,
+      "n_vars": 21145,
+      "obs_columns": [
+        "cell_barcode",
+        "sample_id",
+        "CD3",
+        "sample_number",
+        "cell_type",
+        "batch",
+        "n_counts",
+        "n_genes",
+        "log_counts",
+        "frac_mito",
+        "sample_batch",
+        "leiden",
+        "cell_type_fullname",
+        "cell_type_coarse"
+      ],
+      "var_columns": [
+        "gene_ENSG",
+        "gene_name"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+model,fold,loo_sse_train_mean,loo_sse_none,loo_method,response_center_chosen
+single,-Catechin,69.74832371555308,69.77768213435965,analytic,train-mean
+single,1400W 2HCl,69.77039144360806,69.79968009738727,analytic,train-mean
+single,2'-Deoxyinosine,69.65461199953369,69.68564318781466,analytic,train-mean
+single,2-Acetylphenothiazine,69.70623029907978,69.7357778982167,analytic,train-mean
+single,2-Aminobenzenesulfonamide,69.73533273731579,69.76610155385146,analytic,train-mean
+single,2-Methoxyestradiol,69.68612758893482,69.71604434164777,analytic,train-mean
+single,4-Aminosalicylic acid,69.74018214094791,69.7694345932092,analytic,train-mean
+single,4-Biphenylacetic acid,69.73510973248935,69.76599576795827,analytic,train-mean
+single,4-Methylesculetin,69.74803564074469,69.77699531196146,analytic,train-mean
+single,6-Benzylaminopurine,69.71359921671463,69.74166255239794,analytic,train-mean
+single,6-Mercaptopurine Monohydrate,69.7160488986167,69.74256434494683,analytic,train-mean
+single,6-Paradol,69.74651859804534,69.77620091312752,analytic,train-mean
+single,ATI-2341,69.64075892454855,69.670871048192,analytic,train-mean
+single,AUNP-12,69.66147191902681,69.69260376082886,analytic,train-mean
+single,Abacavir,69.73322073120646,69.76463297051814,analytic,train-mean
+single,Acacetin,69.75557673189958,69.78515560956639,analytic,train-mean
+single,Acarbose,69.71317974833094,69.74346046487028,analytic,train-mean
+single,Aceclofenac,69.67641608091256,69.7078850258586,analytic,train-mean
+single,Acemetacin,69.74240456265602,69.77155622008549,analytic,train-mean
+single,Acetanilide,69.19922426648877,69.20746302889411,analytic,train-mean
+single,Acetosyringone,69.71709958617765,69.74584931719096,analytic,train-mean
+single,Acetylcysteine,69.66091602038607,69.68465733762763,analytic,train-mean
+single,Acitretin,69.67416942027725,69.70177372419482,analytic,train-mean
+single,Actarit,69.73470472575883,69.76556708913154,analytic,train-mean
+single,Adapalene,69.70672533168018,69.73432623731372,analytic,train-mean
+single,Adenosine 5'-monophosphate monohydrate,69.76633389103124,69.79604801143648,analytic,train-mean
+single,Afatinib,69.53309797248343,69.56640719670224,analytic,train-mean
+single,Agmatine sulfate,69.73852100972405,69.76589646945007,analytic,train-mean
+single,Agomelatine,69.6436209939082,69.67469927034114,analytic,train-mean
+single,Aklomide,69.75409288930351,69.78321505518407,analytic,train-mean
+single,Alcaftadine,69.75065412564402,69.78029936995978,analytic,train-mean
+single,Allopurinol Sodium,69.27851990579956,69.32162658367267,analytic,train-mean
+single,Alogliptinbenzoate,69.68387047993475,69.7103894952995,analytic,train-mean
+single,Aloperine,69.6802725109709,69.71230155587583,analytic,train-mean
+single,Alprostadil,69.37243583438979,69.40550882295233,analytic,train-mean
+single,Altretamine,69.74058186991286,69.76738462425742,analytic,train-mean
+single,Amfenac Sodium Monohydrate,69.76081523806829,69.79033139582934,analytic,train-mean
+single,Amlexanox,69.69124010559507,69.72002811570002,analytic,train-mean
+single,Amodiaquine dihydrochloride dihydrate,70.10974519861833,70.13578732712489,analytic,train-mean
+single,Amodiaquine hydrochloride,70.02655256704782,70.05324664282622,analytic,train-mean
+single,Amonafide,69.71370643164894,69.74390343049721,analytic,train-mean
+single,Amoxicillin trihydrate,69.75163365841534,69.77842167594304,analytic,train-mean
+single,Ampiroxicam,69.71458813351197,69.74381589478925,analytic,train-mean
+single,Angelic acid,69.68747449005252,69.71988088469286,analytic,train-mean
+single,Antipyrine,69.76875174354375,69.79800664632728,analytic,train-mean
+single,Apocynin,69.75077704563384,69.78230399651117,analytic,train-mean
+single,Apremilast,69.10981921225311,69.1367567744568,analytic,train-mean
+single,Asaraldehyde,69.75486265502573,69.78394620784866,analytic,train-mean
+single,Asiaticoside,69.75351674155935,69.78486706702442,analytic,train-mean
+single,Aspirin,69.74778526549488,69.7772013129922,analytic,train-mean
+single,Astaxanthin,69.72543021633552,69.751742384633,analytic,train-mean
+single,Astilbin,69.66478711020629,69.69411888949143,analytic,train-mean
+single,Atractylenolide I,69.72022205187233,69.74855067279131,analytic,train-mean
+single,Avermectin B1,69.65008204112256,69.6808026817979,analytic,train-mean
+single,Axitinib,69.4532040600657,69.48261507728105,analytic,train-mean
+single,Azatadine dimaleate,69.72457123322559,69.75343763074098,analytic,train-mean
+single,Azathioprine,69.74804826142713,69.77982985656061,analytic,train-mean
+single,Azelastine HCl,69.74641984351177,69.77791487959763,analytic,train-mean
+single,BAF312,69.66918304553907,69.69979548425036,analytic,train-mean
+single,BAY 1895344,69.47118123182806,69.49745660627548,analytic,train-mean
+single,BI-3812,69.66129589073958,69.69043415823873,analytic,train-mean
+single,BMS-378806,69.35123192669941,69.38089584505347,analytic,train-mean
+single,BMS-813160,69.71353082725571,69.74267149326994,analytic,train-mean
+single,BMS202,69.542350007908,69.57159327447948,analytic,train-mean
+single,Balsalazide disodium,69.68442001301733,69.71385418296276,analytic,train-mean
+single,Baohuoside I,69.75113824520452,69.78017882801774,analytic,train-mean
+single,Beclomethasone dipropionate,69.74023502477644,69.77061761224759,analytic,train-mean
+single,Bedaquiline,69.7528825700157,69.78430465163777,analytic,train-mean
+single,Belinostat,68.11877548924816,68.1270484987835,analytic,train-mean
+single,Benazepril HCl,69.64775890002903,69.68246873275126,analytic,train-mean
+single,Bendamustine HCl,69.44088625032632,69.47148708054226,analytic,train-mean
+single,Benorylate,69.74727452846203,69.77634397033783,analytic,train-mean
+single,Benzalkonium chloride,69.74163704886898,69.76967315381432,analytic,train-mean
+single,Benzydamine HCl,69.7263356498263,69.75572247552068,analytic,train-mean
+single,Bepotastine Besilate,69.75283804664599,69.78173109779397,analytic,train-mean
+single,Betahistine 2HCl,69.73042161604752,69.75953380141317,analytic,train-mean
+single,Betamethasone Valerate,69.75525545166258,69.78502712297846,analytic,train-mean
+single,Bicalutamide,69.60666642481591,69.63639933821764,analytic,train-mean
+single,Bifendate,69.74887720283297,69.77850050141522,analytic,train-mean
+single,Bilastine,69.76491934454404,69.79444158094302,analytic,train-mean
+single,Bimatoprost,69.74068194323505,69.76892920845253,analytic,train-mean
+single,Bindarit,69.70731472368587,69.73727923817535,analytic,train-mean
+single,Bisoprolol fumarate,69.43633503076137,69.46230353251322,analytic,train-mean
+single,Bornyl acetate,69.70089964347815,69.73266398508243,analytic,train-mean
+single,Bortezomib,66.74148375378681,66.76845287086391,analytic,train-mean
+single,Bosutinib,68.27033304316944,68.28870686458922,analytic,train-mean
+single,Bromfenac Sodium,69.75434118575376,69.78321588610186,analytic,train-mean
+single,Brompheniramine hydrogen maleate,69.68251469543452,69.7119456017968,analytic,train-mean
+single,Bucetin,69.69655148210276,69.72398158040036,analytic,train-mean
+single,Budesonide,69.73694774086796,69.76650595169164,analytic,train-mean
+single,Bufexamac,69.68303939814942,69.71156788431472,analytic,train-mean
+single,Bulleyaconi cine A,69.64654067596675,69.67798116999532,analytic,train-mean
+single,Bumetanide,69.65681585261764,69.68630639235195,analytic,train-mean
+single,Busulfan,69.72390085429043,69.76106962991511,analytic,train-mean
+single,C-DIM12,69.65820907575379,69.68812385703438,analytic,train-mean
+single,CA-4948,69.69359153185272,69.72428211192924,analytic,train-mean
+single,Cabozantinib,69.73952093835993,69.76949333068931,analytic,train-mean
+single,Camostat Mesilate,69.62501677339318,69.6570162244624,analytic,train-mean
+single,Capecitabine,69.74865802250139,69.7762876519592,analytic,train-mean
+single,CarbinoxaMine Maleate,69.73750881674383,69.76764786376305,analytic,train-mean
+single,Carmofur,69.72647840199576,69.75499829411785,analytic,train-mean
+single,Carnosic acid,69.74417093417225,69.77301821480617,analytic,train-mean
+single,Carprofen,69.63921328105107,69.66823224814591,analytic,train-mean
+single,Carsalam,69.7286920978968,69.75903263617357,analytic,train-mean
+single,Carvacrol,69.72714047287283,69.75650020415894,analytic,train-mean
+single,Catalpol,69.75050429337651,69.78412760238001,analytic,train-mean
+single,Cefmetazole sodium,69.7405439916366,69.769267270358,analytic,train-mean
+single,Cefoxitin sodium,69.73711436256387,69.76537586942658,analytic,train-mean
+single,Cefuroxime axetil,69.74678738677953,69.77629910547384,analytic,train-mean
+single,Celecoxib,69.55776552524335,69.58549701605055,analytic,train-mean
+single,Cerdulatinib,68.98900817003931,69.02216827638686,analytic,train-mean
+single,Cetirizine DiHCl,69.57397292226312,69.601626405664,analytic,train-mean
+single,Chelidamic acid hydrate,69.70623831747383,69.7359506042803,analytic,train-mean
+single,Chelidonic acid,69.72363022664013,69.75114138731936,analytic,train-mean
+single,Chloroquine Phosphate,69.75453667078625,69.78276729658934,analytic,train-mean
+single,Chlorpheniramine Maleate,69.68443688251509,69.71186246719027,analytic,train-mean
+single,Ciclesonide,69.45699963917288,69.48840092722875,analytic,train-mean
+single,Cilnidipine,69.63244076634334,69.66070816999715,analytic,train-mean
+single,Cilostazol,69.63775465883798,69.66755408472778,analytic,train-mean
+single,Cimetidine,69.75580457667243,69.78407968585586,analytic,train-mean
+single,Cinacalcet HCl,69.6435570647908,69.6704655327975,analytic,train-mean
+single,Cinchophen,69.72205863955128,69.74965300862422,analytic,train-mean
+single,Ciproxifan Maleate,69.69515771509188,69.72432484821442,analytic,train-mean
+single,Cl-amidine,69.68415569560791,69.7114287730387,analytic,train-mean
+single,Cladribine,69.65519842253292,69.68484940054643,analytic,train-mean
+single,Clemastine Fumarate,69.77227734856163,69.80212043919525,analytic,train-mean
+single,Clobetasol propionate,69.5436609281865,69.57407541423075,analytic,train-mean
+single,Clonixin,69.64213321308623,69.67363395891704,analytic,train-mean
+single,Cloperastine hydrochloride,69.72746203564466,69.75632320627923,analytic,train-mean
+single,Compstatin,69.73895148600536,69.76969565373399,analytic,train-mean
+single,Cortisone acetate,69.69536436718519,69.72236296369871,analytic,train-mean
+single,Coumarin,69.67214503817056,69.69990018590103,analytic,train-mean
+single,Crizotinib,69.55642689972765,69.58108514385295,analytic,train-mean
+single,Cu-CPT22,69.41482721031187,69.44622984138373,analytic,train-mean
+single,Curculigoside,69.75998949495161,69.78900682560754,analytic,train-mean
+single,Curcumenol,69.76861687985586,69.79693618058384,analytic,train-mean
+single,Curcumin,69.74556900275928,69.77530407140546,analytic,train-mean
+single,Curcurbitacin IIA,69.73398335735084,69.76489337705968,analytic,train-mean
+single,Cyclizine 2HCl,69.7707190244978,69.80001894833865,analytic,train-mean
+single,Cyclosporin A,69.5186796281628,69.54743193592176,analytic,train-mean
+single,Cyproheptadine hydrochloride,69.76083403463505,69.79192022501543,analytic,train-mean
+single,D-Glucurone,69.73327555879362,69.7642209200791,analytic,train-mean
+single,D-Pinitol,69.69924920282159,69.71747103951037,analytic,train-mean
+single,DAPTA,69.782658492395,69.81178931525201,analytic,train-mean
+single,Daclatasvir Digydrochloride,69.49994318443413,69.52300530051377,analytic,train-mean
+single,Darunavir,69.7656704590262,69.79459149050534,analytic,train-mean
+single,Dasatinib,67.63565255366959,67.65799767669026,analytic,train-mean
+single,Decitabine,69.74064337818211,69.76850514276762,analytic,train-mean
+single,Deflazacort,69.76312537950244,69.79257186291531,analytic,train-mean
+single,Dehydroandrographolide Succinate Potasium Salt,69.74582273546581,69.77457282963537,analytic,train-mean
+single,Demethylzeylasteral,69.73432245984823,69.76345775199599,analytic,train-mean
+single,Desloratadine,69.77344823612044,69.80233946836013,analytic,train-mean
+single,Desonide,69.74165591188637,69.77172078994204,analytic,train-mean
+single,Dexamethasone,69.87866746733337,69.90592711583199,analytic,train-mean
+single,Dexamethasone Acetate,69.66350422089073,69.96511196549463,analytic,train-mean
+single,Dexrazoxane HCl,69.37587544829023,69.40083365480379,analytic,train-mean
+single,Diacerein,69.73672393775647,69.76530307673784,analytic,train-mean
+single,Diammonium Glycyrrhizinate,69.74063996082397,69.76921328435316,analytic,train-mean
+single,Diclofenac Diethylamine,69.73864391192907,69.76845870116927,analytic,train-mean
+single,Diclofenac Potassium,69.73543326376179,69.76349864966792,analytic,train-mean
+single,Dienogest,69.60917418955287,69.63641582807429,analytic,train-mean
+single,Diflorasone,69.59872041634557,69.62988539488111,analytic,train-mean
+single,Diflunisal,69.72651577405179,69.75839044623177,analytic,train-mean
+single,Difluprednate,69.61147835206731,69.64109067353952,analytic,train-mean
+single,Dihydromyricetin,69.73874898765031,69.76790740798586,analytic,train-mean
+single,Dimethyl Fumarate,69.70559736079711,69.73850255836953,analytic,train-mean
+single,Dimetridazole,69.7430560844556,69.77326688689685,analytic,train-mean
+single,Diosmin,69.71993747628042,69.74823415920731,analytic,train-mean
+single,Diphenhydramine HCl,69.74378578576628,69.77390288775132,analytic,train-mean
+single,Diphenyleneiodonium chloride,69.25110732479445,69.28223079154284,analytic,train-mean
+single,Disodium Cromoglycate,69.68234545984149,69.71284972960777,analytic,train-mean
+single,Docetaxel,69.77510591566272,69.80473097858203,analytic,train-mean
+single,Doramapimod,69.52524484693295,69.55415861433688,analytic,train-mean
+single,Doripenem Hydrate,69.72947603771456,69.75953162741389,analytic,train-mean
+single,Doxazosin Mesylate,69.66451333386598,69.69451625097037,analytic,train-mean
+single,Doxepin HCl,69.7380146822286,69.76668142378341,analytic,train-mean
+single,Doxorubicin HCl,69.66647850785495,69.69545606496987,analytic,train-mean
+single,Doxylamine Succinate,69.70292863498621,69.73182563569931,analytic,train-mean
+single,Drospirenone,69.7252261444241,69.75440215368718,analytic,train-mean
+single,Dutasteride,70.01924387362064,69.84059293665584,analytic,none
+single,Ebastine,69.74086432354031,69.76961650554114,analytic,train-mean
+single,Echinacoside,69.86588240598466,69.8946474475447,analytic,train-mean
+single,Echinocystic acid,69.72587092447452,69.75470466293902,analytic,train-mean
+single,Econazole,69.63929715689787,69.67728293987055,analytic,train-mean
+single,Eleutheroside B,69.72412269274442,69.75376431036291,analytic,train-mean
+single,Emricasan,69.21508738753566,69.24490524991747,analytic,train-mean
+single,Entecavir,69.73464866174086,69.76046035090656,analytic,train-mean
+single,Entinostat,69.2133213591916,69.24158031323779,analytic,train-mean
+single,Enzalutamide,69.68758092732463,69.71711318733927,analytic,train-mean
+single,Enzastaurin,69.40821909165356,69.43946442466883,analytic,train-mean
+single,Epinastine HCl,69.64764742137501,69.67123387566814,analytic,train-mean
+single,Epoxomicin,65.04435716528278,65.05601311520729,analytic,train-mean
+single,Escin,69.74913566461726,69.77808359906167,analytic,train-mean
+single,Ethamsylate,69.75049617174292,69.77782212995868,analytic,train-mean
+single,Ethyl ferulate,69.76915450611972,69.79917240543617,analytic,train-mean
+single,Etodolac,69.66123713111796,69.69017610038915,analytic,train-mean
+single,Etomidate,69.7095031907298,69.74228041394898,analytic,train-mean
+single,Etoposide,69.57944672705784,69.60876271128323,analytic,train-mean
+single,Etoricoxib,69.75351026034224,69.78285259317673,analytic,train-mean
+single,Etretinate,69.75027838525946,69.77954893148495,analytic,train-mean
+single,Eucalyptol,69.73109539675895,69.75516815541229,analytic,train-mean
+single,Eugenol,69.70922937175183,69.73678095592214,analytic,train-mean
+single,Eupatilin,69.69874808632558,69.72584552864768,analytic,train-mean
+single,Everolimus,70.05551642140004,70.08233213651161,analytic,train-mean
+single,Exemestane,69.52047803130513,69.54885463426909,analytic,train-mean
+single,Famotidine,69.74591857415069,69.7738590472149,analytic,train-mean
+single,Febuxostat,69.63995365841961,69.66713753549693,analytic,train-mean
+single,Fenamic acid,69.71605479653488,69.7444846907309,analytic,train-mean
+single,Fenbufen,69.67588177332617,69.7046276899333,analytic,train-mean
+single,Fenoprofen calcium hydrate,69.75227753717846,69.78093314507396,analytic,train-mean
+single,Ferulic acid methyl ester,69.72052917773749,69.74879579604843,analytic,train-mean
+single,Fexofenadine HCl,69.71444531243313,69.73985495931433,analytic,train-mean
+single,Filgotinib,69.7207681983781,69.74983283988644,analytic,train-mean
+single,Finasteride,69.52435031080083,69.55271510782481,analytic,train-mean
+single,Floxuridine,69.71863701377379,69.74783844840587,analytic,train-mean
+single,Fluconazole,69.74852487240601,69.77732679680395,analytic,train-mean
+single,Fludarabine Phosphate,69.68069418716357,69.71099332562719,analytic,train-mean
+single,Fludrocortisone acetate,70.0534910826719,70.08249541337211,analytic,train-mean
+single,Flufenamic acid,69.73238242302537,69.76146355461599,analytic,train-mean
+single,Flumazenil,69.60746878304013,69.6387316895206,analytic,train-mean
+single,Flunixin Meglumin,69.7594865896143,69.78856013855263,analytic,train-mean
+single,Fluocinonide,69.71807346646098,69.95036862453051,analytic,train-mean
+single,Fluorometholone,69.80190477661158,69.83333156053892,analytic,train-mean
+single,Fluorometholone Acetate,69.73027717432527,69.75948600446968,analytic,train-mean
+single,Fluorouracil,69.59392070118805,69.61603527123378,analytic,train-mean
+single,Flupirtine maleate,69.73838630269822,69.7685688260103,analytic,train-mean
+single,Flurbiprofen,69.69191293781621,69.7186765301025,analytic,train-mean
+single,Fluticasone propionate,69.83285765625247,69.86293099968287,analytic,train-mean
+single,Forsythin,69.7475139985093,69.77655080796225,analytic,train-mean
+single,Fostamatinib,69.64427810444042,69.67426999279702,analytic,train-mean
+single,Fulvestrant,69.61088049400558,69.64062954143427,analytic,train-mean
+single,Fusidine,69.67585789053726,69.70328778666413,analytic,train-mean
+single,GI254023X,69.62049333671033,69.64976184933312,analytic,train-mean
+single,GKT137831,69.73473586538572,69.76447506822248,analytic,train-mean
+single,GS-9620,69.71849462447382,69.74836137518332,analytic,train-mean
+single,Gabexate Mesylate,69.74041999761405,69.76792293303882,analytic,train-mean
+single,Gallic acid,69.72001507381293,69.7490971000797,analytic,train-mean
+single,Ganoderic acid A,69.69799520302183,69.72927304320606,analytic,train-mean
+single,Gefitinib,69.62543482110759,69.65650066051005,analytic,train-mean
+single,Geniposidic acid,69.7301847302561,69.75800950322147,analytic,train-mean
+single,Genistein,69.73897656028043,69.76815304094148,analytic,train-mean
+single,Gentisic acid,69.6148573719333,69.64376792884102,analytic,train-mean
+single,Gestodene,69.6540259527607,69.68652939852693,analytic,train-mean
+single,Gibberellic acid,69.66531271544041,69.69509140023465,analytic,train-mean
+single,Ginsenoside Rb1,69.70801633570565,69.7375183409593,analytic,train-mean
+single,Glimepiride,69.68409256279567,69.71291204412779,analytic,train-mean
+single,Glutathione,69.72665512372791,69.7563120335271,analytic,train-mean
+single,Guaiacol,69.74108312423192,69.77027232892351,analytic,train-mean
+single,Halcinonide,69.02026163653356,69.05750643368484,analytic,train-mean
+single,Halobetasol Propionate,69.67415513126038,69.70466247710121,analytic,train-mean
+single,Halofuginone,64.45562089614626,64.48221903986764,analytic,train-mean
+single,Hesperetin,69.68599817605104,69.71612827208554,analytic,train-mean
+single,Histamine,69.73479114476983,69.76135432175188,analytic,train-mean
+single,Histamine Phosphate,69.6075382780229,69.63408176260637,analytic,train-mean
+single,Hydroquinone,69.74348169314337,69.77471331161661,analytic,train-mean
+single,Hydroxy Camptothecine,69.55360188298883,69.57904285700171,analytic,train-mean
+single,Hydroxytyrosol Acetate,69.73387609416534,69.76358894941669,analytic,train-mean
+single,Hydroxyzine 2HCl,69.7074934020523,69.73713817831245,analytic,train-mean
+single,Hyperoside,69.56702068823799,69.59158625502405,analytic,train-mean
+single,INF39,69.73339881052902,69.7614191336259,analytic,train-mean
+single,ISO-1,69.67777630086327,69.71127140732733,analytic,train-mean
+single,Ibudilast,69.75006267121142,69.77994625013072,analytic,train-mean
+single,Ibuprofen,69.74914577176067,69.77890378387343,analytic,train-mean
+single,Ibuprofen Lysine,69.63213198098904,69.66024877456886,analytic,train-mean
+single,Idebenone,69.76543507042364,69.79493240939465,analytic,train-mean
+single,Idramantone,69.71528458526251,69.74451777734853,analytic,train-mean
+single,Ifosfamide,69.5167930091385,69.56357458423562,analytic,train-mean
+single,Imatinib Mesylate,69.6310328010749,69.6622685388277,analytic,train-mean
+single,Imazalil,69.58441133472623,69.61042848686841,analytic,train-mean
+single,Imidazolidinyl Urea,69.7276623978943,69.75788634005919,analytic,train-mean
+single,Imiquimod,69.74376481593946,69.7727695159256,analytic,train-mean
+single,Imperatorin,69.69040385113718,69.71599353115961,analytic,train-mean
+single,Indomethacin,69.68764169855554,69.71682670753245,analytic,train-mean
+single,Indoximod,69.70701494665508,69.7352630071117,analytic,train-mean
+single,Isoalantolactone,69.6083042100937,69.63620279188402,analytic,train-mean
+single,Isoprinosine,69.76976350872259,69.7993704084997,analytic,train-mean
+single,Isopsoralen,69.74591413438043,69.77506664960774,analytic,train-mean
+single,Isotretinoin,69.61569440775742,69.64539318554613,analytic,train-mean
+single,Isoxepac,69.62982714861872,69.65964068414694,analytic,train-mean
+single,JNJ-7777120,69.77307771695047,69.80227946125014,analytic,train-mean
+single,Kasugamycin hydrochloride,69.63072699381308,69.65792897748557,analytic,train-mean
+single,Ketoprofen,69.53902058700896,69.5687215442274,analytic,train-mean
+single,Ketorolac,69.73669187990532,69.76587765358879,analytic,train-mean
+single,Ketotifen Fumarate,69.75012654304044,69.77960068299049,analytic,train-mean
+single,L-Arginine HCl,69.74519495640226,69.77519604182129,analytic,train-mean
+single,L-Cycloserine,69.63139047436216,69.65368827480434,analytic,train-mean
+single,L-NAME HCl,69.73361608819303,69.76514077245093,analytic,train-mean
+single,Lafutidine,69.69891180700509,69.72830863455674,analytic,train-mean
+single,Lapatinib Ditosylate,69.57665214694174,69.60628843085966,analytic,train-mean
+single,Laquinimod,69.7519871922315,69.78109788677583,analytic,train-mean
+single,Latanoprost,69.7509802799718,69.78063242505235,analytic,train-mean
+single,Latrepirdine 2HCl,69.58851344504845,69.62870600651102,analytic,train-mean
+single,Leflunomide,69.7447302970227,69.77385527768942,analytic,train-mean
+single,Lenalidomide,69.54653037033636,69.57521675747466,analytic,train-mean
+single,Lenvatinib,69.79332775835124,69.8230720292695,analytic,train-mean
+single,Letrozole,69.5545327969715,69.58116957102263,analytic,train-mean
+single,Levamisole hydrochloride,69.72651538111987,69.75611855545219,analytic,train-mean
+single,Levodropropizine,69.65538858584657,69.68341021441569,analytic,train-mean
+single,Lidocaine,69.63681025674211,69.66713366144803,analytic,train-mean
+single,Lincomycin Hydrochloride Monohydrate,69.66241046822073,69.69436880142321,analytic,train-mean
+single,Loganin,69.74753457444524,69.77538276469686,analytic,train-mean
+single,Loratadine,69.69362743369865,69.7271415849079,analytic,train-mean
+single,Lornoxicam,69.73519510977829,69.76398235875737,analytic,train-mean
+single,Losartan Potassium,69.61492548924853,69.63984775926355,analytic,train-mean
+single,Loteprednol etabonate,69.70907429124334,69.73821743801275,analytic,train-mean
+single,Loxoprofen,69.70033294713892,69.73167249959528,analytic,train-mean
+single,Loxoprofen Sodium,69.70677492559068,69.73541672112019,analytic,train-mean
+single,Lumiracoxib,69.71841909955754,69.74504294639881,analytic,train-mean
+single,Lysionotin,69.75379729250234,69.78285866963532,analytic,train-mean
+single,MCC950,69.75344723707063,69.7824105061935,analytic,train-mean
+single,MI-2,69.6949324120353,69.72373061484444,analytic,train-mean
+single,MS1943,69.6623238655508,69.69143916999664,analytic,train-mean
+single,Maraviroc,69.75432688312299,69.78321066013734,analytic,train-mean
+single,Marimastat,69.6414317780164,69.67791314766721,analytic,train-mean
+single,Masitinib,70.01563348879141,70.0441104605805,analytic,train-mean
+single,Meclizine 2HCl,69.68225833549238,69.71127806591113,analytic,train-mean
+single,Meclofenamate Sodium,69.71666922541078,69.74783097450849,analytic,train-mean
+single,Mefenamic Acid,69.64881349134555,69.67832992217325,analytic,train-mean
+single,Megestrol Acetate,69.58357885149323,69.61290771225201,analytic,train-mean
+single,Melatonin,69.69130465058652,69.72158116194436,analytic,train-mean
+single,Meloxicam,69.71274977260002,69.7420911088112,analytic,train-mean
+single,Meprednisone,69.6741192496169,69.7046232318324,analytic,train-mean
+single,Mercaptopurine,69.71230652902457,69.74419535525158,analytic,train-mean
+single,Mesalamine,69.60688577832576,69.6354652152332,analytic,train-mean
+single,Methotrexate,69.4899696394502,69.52083776063165,analytic,train-mean
+single,Methyl gallate,69.71179226585491,69.7433217998388,analytic,train-mean
+single,Methylprednisolone,69.49495972847726,69.5277546435549,analytic,train-mean
+single,Mianserin HCl,69.73827943337982,69.76829744894998,analytic,train-mean
+single,Mizoribine,69.74222263480031,69.77118057364204,analytic,train-mean
+single,Mometasone furoate,69.6519114262198,69.68268264829777,analytic,train-mean
+single,Monotropein,69.74985864709062,69.77905081009533,analytic,train-mean
+single,Morroniside,69.71738741422685,69.7474469425859,analytic,train-mean
+single,Motolimod,69.33854696530562,69.36563464685841,analytic,train-mean
+single,Muscone,69.67849555606146,69.70779148711726,analytic,train-mean
+single,Mycophenolate Mofetil,69.75797274624627,69.787057460587,analytic,train-mean
+single,N-Sulfo-glucosamine sodium salt,69.74170158495787,69.77381557746205,analytic,train-mean
+single,NLRP3 Inflammasome Inhibitor I,69.75176077816585,69.78143260796548,analytic,train-mean
+single,NS-398,69.61354825339967,69.6429879219444,analytic,train-mean
+single,Nabumetone,69.72045974736363,69.74874882768637,analytic,train-mean
+single,Nafamostat Mesylate,69.68446342990461,69.71294905831505,analytic,train-mean
+single,Naftopidil DiHCl,69.69332563183639,69.72188096445956,analytic,train-mean
+single,Naproxen Sodium,69.7098500917399,69.73873174366473,analytic,train-mean
+single,Neohesperidin,69.48672955942114,69.51566413344815,analytic,train-mean
+single,Nepafenac,69.71960199792201,69.74882595157402,analytic,train-mean
+single,Niflumic acid,69.70950863471606,69.73942871984917,analytic,train-mean
+single,Nifuratel,69.67946009883933,69.70848807067165,analytic,train-mean
+single,Nilotinib,69.39144877885377,69.41046952009194,analytic,train-mean
+single,Nimesulide,69.76451216505467,69.79539121203705,analytic,train-mean
+single,Nintedanib,68.45769262233021,68.48877738506279,analytic,train-mean
+single,Nizatidine,69.7575119885726,69.78511378601495,analytic,train-mean
+single,Oclacitinibmaleate,69.57728985027538,69.6064680075957,analytic,train-mean
+single,Olaparib,69.69755247005315,69.7275812001061,analytic,train-mean
+single,Oleuropein,69.71497721042311,69.7437508191833,analytic,train-mean
+single,Olopatadine HCl,69.77609292199244,69.80496840716026,analytic,train-mean
+single,Olsalazine Sodium,69.72293485793922,69.75845508176494,analytic,train-mean
+single,Oltipraz,69.71631001532162,69.74822664673614,analytic,train-mean
+single,Oxaprozin,69.74567227784812,69.77395599774073,analytic,train-mean
+single,Ozanimod,69.61556665020349,69.6450587401645,analytic,train-mean
+single,PF-04418948,69.72831349862763,69.7582261189153,analytic,train-mean
+single,PSI-6206,69.7364373587839,69.76356687187248,analytic,train-mean
+single,Paclitaxel,69.64795700605977,69.67462452125002,analytic,train-mean
+single,Panaxatriol,69.65434923242722,69.68782583459455,analytic,train-mean
+single,Panobinostat,64.65394211115186,64.67724670370274,analytic,train-mean
+single,Parecoxib,69.73541703602334,69.76530771173168,analytic,train-mean
+single,Patchouli alcohol,69.69006552830785,69.71454832086887,analytic,train-mean
+single,Pazopanib HCl,69.17970773846567,69.20976176647486,analytic,train-mean
+single,Pemirolast potassium,69.693582920402,69.72330832116977,analytic,train-mean
+single,Phenacetin,69.76756947654945,69.79694017259963,analytic,train-mean
+single,Phenidone,69.02077154886979,69.0488129159676,analytic,train-mean
+single,Pheniramine Maleate,69.67771534750514,69.70750000238378,analytic,train-mean
+single,Phenylbutazone,69.62084713281715,69.64968102708355,analytic,train-mean
+single,Picroside II,69.73934089259481,69.76705244771523,analytic,train-mean
+single,Pidotimod,69.74340482984435,69.77093572901718,analytic,train-mean
+single,Pimecrolimus,69.80133456835961,69.83215714571236,analytic,train-mean
+single,Pipemidic acid,69.74122055939125,69.76952019478853,analytic,train-mean
+single,Piperlongumine,69.71959269826385,69.7486178141903,analytic,train-mean
+single,Pirfenidone,69.721576062493,69.75325817978306,analytic,train-mean
+single,Piroctone Olamine,69.70407572952736,69.7347988047809,analytic,train-mean
+single,Piroxicam,69.74755516866075,69.77601939456406,analytic,train-mean
+single,Plerixafor 8HCl,69.6782488079321,69.70852024488562,analytic,train-mean
+single,Pomalidomide,69.73623810637694,69.76408564929686,analytic,train-mean
+single,Ponesimod,69.69102084811826,69.72216923479175,analytic,train-mean
+single,Posaconazole,69.6312675520702,69.66216378493488,analytic,train-mean
+single,Pranlukast,69.7171692094513,69.74645403440508,analytic,train-mean
+single,Pranoprofen,69.7061984920727,69.7389675167254,analytic,train-mean
+single,Prednisolone Acetate,69.61056228496861,69.6397477830323,analytic,train-mean
+single,Prednisone,69.62827416584045,69.65461765707292,analytic,train-mean
+single,Promethazine HCl,69.70577545080687,69.73207219014297,analytic,train-mean
+single,Propyphenazone,69.72131989053858,69.75013557939144,analytic,train-mean
+single,Protocatechuic acid,69.77046957248146,69.79982968768132,analytic,train-mean
+single,Pyrantel Pamoate,69.684972803372,69.71295493417969,analytic,train-mean
+single,Pyrogallol,69.7383135281777,69.76893049329476,analytic,train-mean
+single,Quercitrin,69.75669829184315,69.78655371952458,analytic,train-mean
+single,R788 Disodium,69.68031453509747,69.71022138651914,analytic,train-mean
+single,Ralimetinib,69.44078783380013,69.47008034255882,analytic,train-mean
+single,Raloxifene HCl,69.70686950193658,69.73587768413859,analytic,train-mean
+single,Raltegravir potassium,69.73765530158754,69.76746343257965,analytic,train-mean
+single,Raltitrexed,69.61925141485555,69.64988329168409,analytic,train-mean
+single,Ranitidine Hydrochloride,69.75819600687247,69.78698891985775,analytic,train-mean
+single,Rapamycin,69.681104097348,69.70909569999252,analytic,train-mean
+single,Regorafenib,69.75344990587453,69.78271226660793,analytic,train-mean
+single,Reparixin,69.71611105670985,69.74717789346685,analytic,train-mean
+single,Resiquimod,69.55030859473706,69.57840335177973,analytic,train-mean
+single,Revaprazan Hydrochloride,69.75710985590345,69.78631251043612,analytic,train-mean
+single,Ridaforolimus,69.66639361569031,69.69504408072612,analytic,train-mean
+single,Rimantadine Hydrochloride,69.74662167367808,69.77836267554963,analytic,train-mean
+single,Rociletinib,69.76767471201028,69.7972025194765,analytic,train-mean
+single,Rofecoxib,69.75781823515689,69.78704150312117,analytic,train-mean
+single,Roxadustat,69.36050602862232,69.39250015366298,analytic,train-mean
+single,Roxatidine Acetate HCl,69.70139863450558,69.729406126028,analytic,train-mean
+single,Royal jelly acid,69.76144063455541,69.7928853297809,analytic,train-mean
+single,Rucaparib phosphate,69.62910009045414,69.65887921049594,analytic,train-mean
+single,Rupatadine Fumarate,69.66796650325598,69.69514226308813,analytic,train-mean
+single,Rutaecarpine,69.7583584954811,69.78726571073298,analytic,train-mean
+single,Rutin,69.66214798981726,69.69091932430173,analytic,train-mean
+single,Ruxolitinib,68.74052113936833,68.7650713839475,analytic,train-mean
+single,S 38093,69.75354113085058,69.78209977478247,analytic,train-mean
+single,S49076,69.66999691454804,69.70292713976491,analytic,train-mean
+single,SB225002,69.76043590038644,69.78861250920185,analytic,train-mean
+single,Saikosaponin A,69.74912238779166,69.77788239788975,analytic,train-mean
+single,Salicin,69.77325924185243,69.80235563863974,analytic,train-mean
+single,Salicylic acid,69.43775484432913,69.47302094470795,analytic,train-mean
+single,Sasapyrine,69.71216069897284,69.74149537917702,analytic,train-mean
+single,Schizandrol A,69.68604977511042,69.7157923349711,analytic,train-mean
+single,Scopoletin,69.72807683651371,69.75844113244636,analytic,train-mean
+single,Selexipag,69.56831935191488,69.60035144238333,analytic,train-mean
+single,Sinomenine hydrochloride,69.72749344180359,69.75707859436457,analytic,train-mean
+single,Sodium Nitrite,69.72893181606099,69.75234527375594,analytic,train-mean
+single,Sodium gualenate,69.65340569866598,69.68400588473304,analytic,train-mean
+single,Solithromycin,69.6649451206168,69.6958728314846,analytic,train-mean
+single,Sophoricoside,69.74795110815256,69.77730315423821,analytic,train-mean
+single,Sorafenib Tosylate,69.72189167845768,69.7513657558763,analytic,train-mean
+single,Spermine,69.74688842718172,69.77417619616426,analytic,train-mean
+single,Squalene,69.74827312827694,69.77853385840629,analytic,train-mean
+single,Streptozotocin,69.68569762714253,69.71311508085006,analytic,train-mean
+single,Sulfamethazine Sodium Salt,69.69543108733481,69.72676446098595,analytic,train-mean
+single,Sulfaquinoxaline sodium,69.67791582013615,69.7068235317339,analytic,train-mean
+single,Sulfasalazine,69.69642900168954,69.72565712740504,analytic,train-mean
+single,Sulindac,69.62648754699356,69.65687212139201,analytic,train-mean
+single,Sunitinib Malate,69.34043374641156,69.36792881063911,analytic,train-mean
+single,Suplatast Tosylate,69.77779457882448,69.80685206376663,analytic,train-mean
+single,Suprofen,69.700738701813,69.73133676325419,analytic,train-mean
+single,Swertiamarin,69.75780756479455,69.78630224265447,analytic,train-mean
+single,TAPI-1,69.56243713362682,69.59139144847691,analytic,train-mean
+single,TBHQ,69.73118379902698,69.75870280682518,analytic,train-mean
+single,Tacrolimus,69.94475429629776,69.97583355539041,analytic,train-mean
+single,Takinib,69.73814095083932,69.76769185469558,analytic,train-mean
+single,Tamoxifen,69.72626892615077,69.75447038811897,analytic,train-mean
+single,Tangeretin,69.73851595048278,69.7692607567062,analytic,train-mean
+single,Tannic acid,69.76608490158092,69.79496851601908,analytic,train-mean
+single,Tazarotene,69.66292249402693,69.6882483825238,analytic,train-mean
+single,Tegafur,69.70467589268077,69.73179837369108,analytic,train-mean
+single,Temozolomide,69.65215702867388,69.68139229423119,analytic,train-mean
+single,Tempol,69.73637331143968,69.76803750691236,analytic,train-mean
+single,Temsirolimus,70.20682989555235,70.23461918489754,analytic,train-mean
+single,Tenoxicam,69.76802529471836,69.79743451222669,analytic,train-mean
+single,Teriflunomide,69.74873921040725,69.77817860827741,analytic,train-mean
+single,Tetrahydrozoline HCl,69.7117637810435,69.74449688787143,analytic,train-mean
+single,Tetramethylpyrazine,69.75106869795047,69.78362924967155,analytic,train-mean
+single,Thalidomide,69.70760016802535,69.73578270012592,analytic,train-mean
+single,Thymopentin,69.70239400396173,69.73338283762777,analytic,train-mean
+single,Thymoquinone,69.71322090931508,69.74425230815734,analytic,train-mean
+single,Tiopronin,69.72678817054339,69.75095563010944,analytic,train-mean
+single,Tivozanib,69.69970031059364,69.72781055838836,analytic,train-mean
+single,Tofacitinib,70.27401892851493,70.29647987611557,analytic,train-mean
+single,Tofacitinib Citrate,70.21766111624696,70.24045821623807,analytic,train-mean
+single,Tolfenamic Acid,69.55213531660195,69.58136297504328,analytic,train-mean
+single,Tolmetin,69.74053561314378,69.76979526673985,analytic,train-mean
+single,Topotecan HCl,69.71821192339604,69.75010940877995,analytic,train-mean
+single,Tranilast,69.67823955790614,69.7063249961677,analytic,train-mean
+single,Triamcinolone,69.78978781079803,69.81874715176612,analytic,train-mean
+single,Trichloroisocyanuric acid,69.70688169909273,69.73103296414484,analytic,train-mean
+single,Tripelennamine HCl,69.73757686262195,69.76646749040134,analytic,train-mean
+single,Trometamol,69.73325306132685,69.75223205109089,analytic,train-mean
+single,Ufenamate,69.71149295820487,69.74036563134571,analytic,train-mean
+single,VGX-1027,69.75604304617926,69.78522982097655,analytic,train-mean
+single,Valdecoxib,69.68930798951574,69.71851398671677,analytic,train-mean
+single,Vemurafenib,69.56312513823268,69.59368755378992,analytic,train-mean
+single,Veratric acid,69.75066316162012,69.7807417602084,analytic,train-mean
+single,Verbascoside,69.9838176757114,70.01332005896433,analytic,train-mean
+single,Vidofludimus,69.70680667021043,69.73586283909938,analytic,train-mean
+single,Vincristine sulfate,69.65939291511233,69.68874673726442,analytic,train-mean
+single,Vismodegib,69.70247292336776,69.73228775600451,analytic,train-mean
+single,Vorinostat,68.86841526843634,68.91048424047878,analytic,train-mean
+single,WZ811,69.70506529998659,69.73823176220355,analytic,train-mean
+single,Xanthohumol,69.5250341983552,69.55649127318532,analytic,train-mean
+single,Xanthoxyline,69.71432215714613,69.74313861747257,analytic,train-mean
+single,Y-320,69.09967269386496,69.12799835611973,analytic,train-mean
+single,ZK756326 2HCl,69.21715971896516,69.25383146691185,analytic,train-mean
+single,Zafirlukast,69.48718837104795,69.51869118171376,analytic,train-mean
+single,Zaltoprofen,69.7716408936162,69.8005077869719,analytic,train-mean
+single,Zileuton,69.69381436520165,69.72093451196614,analytic,train-mean
+single,Zinc Undecylenate,69.72838240244715,69.75915939289845,analytic,train-mean
+single,kaempferide,69.69515996357678,69.7252764339753,analytic,train-mean
+single,sulfaisodimidine,69.76564679429114,69.79436061950888,analytic,train-mean

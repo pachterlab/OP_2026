@@ -1,0 +1,10 @@
+{
+  "adata": "data/norman_ping_program_scores_logcp10k.h5ad",
+  "n_programs": 9,
+  "n_conditions_full": 237,
+  "n_cells_full": 104507,
+  "alpha_full": 0.029401189080160737,
+  "pearson_r_ref_check": 0.9983381994839096,
+  "alpha_cr": 0.2062916524184079,
+  "n_perturbed_full": 236
+}

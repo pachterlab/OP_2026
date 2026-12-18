@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 44" width="60" height="44" stroke-linejoin="round" stroke-linecap="round">
+<desc>Contours of a two-dimensional Gaussian density (wash, fill, shade from outer to inner), tilted because the two coordinates are correlated; the mean is the ink dot at the center. Schematic of one condition's cell distribution in program space.</desc>
+<ellipse cx="30" cy="22" rx="26" ry="13" transform="rotate(-28 30 22)" fill="#E6F1F7" stroke="#003F62" stroke-width="1"/>
+<ellipse cx="30" cy="22" rx="18" ry="9" transform="rotate(-28 30 22)" fill="#B8D8E9" stroke="#003F62" stroke-width="1"/>
+<ellipse cx="30" cy="22" rx="10" ry="5" transform="rotate(-28 30 22)" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+<circle cx="30" cy="22" r="2" fill="#003F62"/>
+</svg>

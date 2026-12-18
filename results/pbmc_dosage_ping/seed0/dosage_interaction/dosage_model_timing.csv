@@ -1,0 +1,7 @@
+grid,model,n_combo,setup_time_seconds,loco_time_seconds,total_time_seconds
+dasatinib_halcinonide,additive_baseline,30,0.0,0.0,0.0
+dasatinib_halcinonide,dspin_joint_fit,30,38.04279696196318,161.8079707659781,199.85076772794127
+dasatinib_halcinonide,pair_model,30,0.0,7.90365669131279,7.90365669131279
+motolimod_tacrolimus,additive_baseline,25,0.0,0.0,0.0
+motolimod_tacrolimus,dspin_joint_fit,25,58.686742849648,958.9036182425916,1017.5903610922396
+motolimod_tacrolimus,pair_model,25,0.0,5.349111519753933,5.349111519753933

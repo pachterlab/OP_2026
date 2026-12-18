@@ -1,0 +1,6 @@
+{
+  "note": "Same as pbmc_arc_state_new_drug_genespace/seed0 but retrained after fixing the missing-normalization bug (CP10K + log1p now applied to raw counts before training, per the 2026-09-11/12 normalization audit). Secondary ping-comparison section crashed as before (shape mismatch, non-blocking, primary outputs written first).",
+  "elapsed_seconds": 704.0,
+  "device": "cuda",
+  "training_dir": "results/pbmc_arc_state_new_drug_genespace/seed0/renorm_training/debug (bio)"
+}

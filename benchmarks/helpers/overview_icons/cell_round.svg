@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="60" height="60" stroke-linejoin="round" stroke-linecap="round">
+<desc>Round cell (suspension cell, lymphocyte, dissociated cell). Body is fill, nucleus is shade.</desc>
+<circle cx="30" cy="30" r="27" fill="#B8D8E9" stroke="#003F62" stroke-width="1.5"/>
+<circle cx="32" cy="31" r="15" fill="#66AAD1" stroke="#003F62" stroke-width="1"/>
+</svg>

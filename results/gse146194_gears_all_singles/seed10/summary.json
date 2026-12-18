@@ -1,0 +1,15 @@
+{
+  "method": "GEARS (all-singles), retrained under the all-singles regime (Supplemental Table S8)",
+  "gears_dir": "results/gse146194_gears_local/seed10",
+  "variant": "all_singles",
+  "seed": 10,
+  "n_train_conditions": 42,
+  "n_val_conditions": 6,
+  "n_test_conditions": 19,
+  "epochs": 20,
+  "device": "cuda",
+  "elapsed_seconds": 5306.1,
+  "n_conditions": 19,
+  "mse_top20_de": 0.07796338307563841,
+  "pearson_top20_de": 0.9626067472471259
+}

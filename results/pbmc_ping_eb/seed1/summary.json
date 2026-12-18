@@ -1,0 +1,41 @@
+{
+  "input": "data/pbmc_drug_panel_ping_program_scores.h5ad",
+  "output_dir": "results/pbmc_ping_eb/seed1",
+  "prediction_model": "eb_shrunk_single_drug_effect_sum",
+  "n_drugs": 12,
+  "n_train_conditions": 12,
+  "n_eval_conditions": 65,
+  "n_total_pair_conditions": 65,
+  "eb_details": {
+    "mean_shrinkage_weight": 0.6335163892635157,
+    "median_shrinkage_weight": 0.7087110624678069
+  },
+  "elapsed_seconds": 0.4,
+  "canonical_observed": "results/_unified/pbmc_condition_responses.csv",
+  "summary": [
+    {
+      "model": "ping_eb_identity_kernel_additive_all_pairs_heldout",
+      "n_conditions": 65,
+      "mean_cosine": 0.8643285195518282,
+      "median_cosine": 0.9487098517033816,
+      "min_cosine": -0.06440423525614856,
+      "mean_rmse": 0.5485265455241601,
+      "median_rmse": 0.4728629983733207,
+      "mean_relative_residual_norm": 0.5342563569532115,
+      "median_relative_residual_norm": 0.44492890565350485,
+      "rrmse": 0.5066040389552603,
+      "global_r2": 0.4923736911512756,
+      "bootstrap_n": 1000,
+      "bootstrap_ci": 0.95,
+      "global_r2_ci_lower": 0.3159993958177184,
+      "global_r2_ci_upper": 0.595595779750945,
+      "mean_cosine_ci_lower": 0.8135097890101756,
+      "mean_cosine_ci_upper": 0.9092112332181835,
+      "mean_relative_residual_norm_ci_lower": 0.46724063126946197,
+      "mean_relative_residual_norm_ci_upper": 0.6102335689571962,
+      "permutation_pvalue_global_r2": 0.0,
+      "permutation_pvalue_mean_cosine": 0.0,
+      "n_permutations": 10000
+    }
+  ]
+}

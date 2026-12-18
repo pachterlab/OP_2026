@@ -1,0 +1,22 @@
+{
+  "method": "PING all-singles variants (Supplemental Table S8)",
+  "ping_dir": "results/gse146194_ping_programs_logcp10k_pairmodel/seed7",
+  "adata": "data/geo_gse146194_gears/gse146194/perturb_processed.h5ad",
+  "eval_set": "standard GEARS split test doubles (n_perturbed_genes == 2, split == test)",
+  "n_eval_conditions": 16,
+  "variants": {
+    "naive_sum_eb": {
+      "models": [
+        "naive_sum"
+      ],
+      "n_train_conditions": 41
+    },
+    "naive_sum_scaled": {
+      "models": [
+        "naive_sum_scaled"
+      ],
+      "n_train_conditions": 41
+    }
+  },
+  "elapsed_seconds": 3.0
+}

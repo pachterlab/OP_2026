@@ -1,0 +1,60 @@
+{
+  "method": "scFoundation-GEARS local",
+  "dataset": "norman",
+  "data_root": "data/geo_norman_gears_scfoundation",
+  "split": "simulation",
+  "seed": 2,
+  "train_gene_set_size": 0.75,
+  "combo_seen2_train_frac": 0.75,
+  "device": "cuda",
+  "batch_size": 3,
+  "epochs": 15,
+  "lr": 0.01,
+  "weight_decay": 0.0005,
+  "singlecell_model_path": "external/scFoundation/model/models/models.ckpt",
+  "finetune_method": "frozen",
+  "elapsed_seconds": 489408.9289281368,
+  "test_metrics": {
+    "mse": 1.936947974893782,
+    "mse_de": 190.77987310469703,
+    "pearson": 0.9813066124916077,
+    "pearson_de": 0.7515474110841751
+  },
+  "split_counts": [
+    {
+      "split": "test",
+      "n_perturbed_genes": 1,
+      "n_conditions": 26
+    },
+    {
+      "split": "test",
+      "n_perturbed_genes": 2,
+      "n_conditions": 82
+    },
+    {
+      "split": "train",
+      "n_perturbed_genes": 0,
+      "n_conditions": 1
+    },
+    {
+      "split": "train",
+      "n_perturbed_genes": 1,
+      "n_conditions": 69
+    },
+    {
+      "split": "train",
+      "n_perturbed_genes": 2,
+      "n_conditions": 39
+    },
+    {
+      "split": "val",
+      "n_perturbed_genes": 1,
+      "n_conditions": 8
+    },
+    {
+      "split": "val",
+      "n_perturbed_genes": 2,
+      "n_conditions": 9
+    }
+  ]
+}

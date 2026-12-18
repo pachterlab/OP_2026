@@ -1,0 +1,18 @@
+{
+  "method": "SAMS-VAE (Bereket & Karaletsos 2023)",
+  "adata": "data/samsvae_gse146194_gears/gse146194.h5ad",
+  "gene_panel_note": "HVG-restricted (~2000 genes + PING design genes), NOT the full geo_norman_gears panel",
+  "split": "canonical combo_seen2 (both genes' singles seen, injected -- not SAMS-VAE's own random OOD split)",
+  "split_conditions_csv": "results/gse146194_gears_local/seed10/gears_split_conditions.csv",
+  "split_subgroup_pkl": "results/gse146194_gears_local/seed10/gears_split_subgroup.pkl",
+  "n_combo_seen2_conditions": 7,
+  "n_scored_conditions": 7,
+  "n_skipped_conditions": 0,
+  "guide": "SAMSVAECorrelatedNormalGuide",
+  "seed": 10,
+  "max_epochs_requested": 200,
+  "best_checkpoint": "results/samsvae_gse146194_ping/seed10/checkpoints/best.ckpt",
+  "ate_n_particles": 2500,
+  "elapsed_seconds": 362.6,
+  "train_seconds": 352.1
+}
